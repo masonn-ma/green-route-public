@@ -1,0 +1,37 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#1db954"/>
+      <stop offset="100%" stop-color="#0a7a38"/>
+    </radialGradient>
+    <radialGradient id="pinGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d4f0e0"/>
+    </radialGradient>
+    <filter id="pinShadow" x="-40%" y="-20%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#044d22" flood-opacity="0.5"/>
+    </filter>
+    <clipPath id="circle-clip">
+      <circle cx="256" cy="256" r="248"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="256" cy="256" r="250" fill="#0d5c2a"/>
+  <circle cx="256" cy="256" r="238" fill="#a8dfc0" opacity="0.3"/>
+  <circle cx="256" cy="256" r="228" fill="url(#bgGrad)"/>
+
+  <g clip-path="url(#circle-clip)" opacity="0.10">
+    <path d="M30 350 Q180 300 340 350 Q420 375 482 330" stroke="white" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M30 385 Q185 332 345 385 Q425 405 482 365" stroke="white" stroke-width="14" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#pinShadow)" clip-path="url(#circle-clip)">
+    <circle cx="256" cy="200" r="155" fill="url(#pinGrad)"/>
+    <path d="M138 285 Q180 370 256 490 Q332 370 374 285" fill="url(#pinGrad)"/>
+  </g>
+
+  <circle cx="256" cy="200" r="115" fill="#0a7a38"/>
+
+  <path d="M272 110 L232 210 L258 210 L240 292 L288 188 L260 188 Z"
+        fill="white" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+</svg>

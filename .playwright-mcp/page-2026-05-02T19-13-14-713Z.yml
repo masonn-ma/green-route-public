@@ -1,0 +1,26 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "Leaflet" [ref=e4] [cursor=pointer]:
+      - /url: https://leafletjs.com
+      - img [ref=e5]
+      - text: Leaflet
+    - text: "| © OpenStreetMap contributors © CARTO"
+  - generic [ref=e9]: Click a route to highlight!
+  - generic [ref=e10]:
+    - button "ℹ️ Info" [ref=e11] [cursor=pointer]
+    - button "⚙️ Settings" [ref=e12] [cursor=pointer]
+    - button "💎 Showcase" [ref=e13] [cursor=pointer]
+  - generic [ref=e14]:
+    - heading "Route Information" [level=2] [ref=e15]
+    - paragraph [ref=e16]: Click on any route to view its Air Quality Index (AQI) and details.
+    - generic [ref=e17]:
+      - strong [ref=e18]: "Route 1:"
+      - text: Low pollution zone
+    - generic [ref=e19]:
+      - strong [ref=e20]: "Route 2:"
+      - text: Moderate pollution
+    - generic [ref=e21]:
+      - strong [ref=e22]: "Route 3:"
+      - text: High pollution area
+  - button "Test" [ref=e23] [cursor=pointer]
+  - button "📍" [ref=e24] [cursor=pointer]

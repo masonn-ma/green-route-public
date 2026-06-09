@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>GreenRoute</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#16a34a">
+    <meta name="description"
+        content="GreenRoute is a pollution-aware route planner for Ho Chi Minh City with map overlays and EV-friendly trip planning.">
+    <meta name="application-name" content="GreenRoute">
+    <meta name="robots" content="index,follow">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="GreenRoute">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="msapplication-TileColor" content="#16a34a">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="GreenRoute">
+    <meta property="og:title" content="GreenRoute">
+    <meta property="og:description"
+        content="Pollution-aware route planning with AQI insights and EV-friendly travel tools.">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="GreenRoute">
+    <meta name="twitter:description"
+        content="Pollution-aware route planning with AQI insights and EV-friendly travel tools.">
+
+    <link rel="icon" href="/favicons/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="../css/marker-cluster.css" />
+    <script src="../js/marker-cluster.js"></script>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <div id="map"></div>
+
+    <!-- Map Mode Controls -->
+    <div class="map-mode-controls">
+        <div id="aqiLegend" class="aqi-legend hidden">
+            <div class="legend-title">
+                <span>AQI<sup>+</sup> US legend</span>
+                <button class="legend-minimize-btn" aria-label="Minimize">−</button>
+            </div>
+            <div class="legend-item"><span class="legend-color" style="background: #9cd84e"></span>0–50 Good</div>
+            <div class="legend-item"><span class="legend-color" style="background: #facf39"></span>51–100 Moderate</div>
+            <div class="legend-item"><span class="legend-color" style="background: #f99049"></span>101–150 Unhealthy for
+                Sensitive Groups</div>
+            <div class="legend-item"><span class="legend-color" style="background: #f65e5f"></span>151–200 Unhealthy
+            </div>
+            <div class="legend-item"><span class="legend-color" style="background: #a070b6"></span>201–300 Very
+                Unhealthy</div>
+            <div class="legend-item"><span class="legend-color" style="background: #a06a7b"></span>301+ Hazardous</div>
+        </div>
+        <div class="map-switch">
+            <div class="map-switch-indicator"></div>
+            <button id="normalMapBtn" class="map-switch-btn active">
+                <span class="switch-icon">🗺️</span>
+                <span class="switch-label">Map</span>
+            </button>
+            <button id="aqiMapBtn" class="map-switch-btn">
+                <span class="switch-icon">🌥️</span>
+                <span class="switch-label">Air Quality</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="navbar">
+        <div id="topBar" class="top-bar">
+
+            <div class="left-section">
+                <!-- Menu Button -->
+                <button id="menuBtn" class="menu-btn">☰</button>
+                <!-- Dropdown Menu -->
+                <div id="dropdown" class="dropdown">
+                    <div id="closeBtn" class="menu-item">☰ Menu</div>
+                    <div id="vehicleBtn" class="menu-item">🚗 Vehicle</div>
+                    <div id="historyBtn" class="menu-item">📜 History</div>
+                    <div id="directionBtn" class="menu-item">🧭 Direction</div>
+                </div>
+            </div>
+
+            <div class="right-section">
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <form id="searchForm" class="search-form" autocomplete="off">
+                        <span class="search-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" class="search-icon-svg" focusable="false">
+                                <circle cx="11" cy="11" r="6.5"></circle>
+                                <line x1="15.5" y1="15.5" x2="20" y2="20"></line>
+                            </svg>
+                        </span>
+                        <input type="text" placeholder="Search" class="search-bar" id="searchInput" name="q">
+                    </form>
+                    <!-- Suggestions panel -->
+                    <div id="suggestions" class="suggestions">
+                    </div>
+                </div>
+                <div id="search-info" class="search-info">
+
+                    <!-- Vehicle Info -->
+                </div>
+                <div id="vehicle-info" class="vehicle-info">
+                    <!-- Close button -->
+                    <span id="vClearBtn" class="clear-btn">✖</span>
+                    <!-- Vehicle information will be displayed here -->
+                    <h2 class="vehicle-title">Previous Vehicles</h2>
+                    <div id="vehicleList"></div>
+                    <!-- Bottom buttons -->
+                    <div class="vehicle-actions">
+                        <button id="chooseBtn">Choose</button>
+                        <button id="addBtn">Add</button>
+                    </div>
+                </div>
+                <!-- Add Vehicle Modal -->
+                <div id="vehicleModal" class="modal">
+                    <h2 class="vehicle-title">Add Vehicle</h2>
+                    <div class="modal-content modern">
+                        <!-- Brand -->
+                        <label>Brand</label>
+                        <div class="input-group">
+                            <select id="brandInput" class="getEVInfo" required>
+                                <option value="" disabled selected hidden>Select brand</option>
+                                <option>Tesla</option>
+                                <option>VinFast</option>
+                            </select>
+                        </div>
+                        <!-- Vehicle category -->
+                        <label>Vehicle Category</label>
+                        <select id="vehicleClassInput" class="getEVInfo">
+                            <option value="battery_swap_bike">Battery-swap bike</option>
+                            <option value="charging_bike">Charging bike</option>
+                            <option value="charging_car">Charging car</option>
+                        </select>
+                        <!-- Battery -->
+                        <label>Battery Percentage (%)</label>
+                        <input id="batteryInput" type="number" placeholder="0-100" class="getEVInfo" min="0" max="100">
+                        <!-- Range -->
+                        <label>Driving Range (km)</label>
+                        <input id="rangeInput" type="number" placeholder="Enter range" class="getEVInfo" min="0">
+                        <label id="vinfastModelGroup" style="display:none;">Model</label>
+                        <div id="vinfastModelGroupInput" style="display:none;" class="input-group">
+                            <input id="modelInput" class="getEVInfo" type="text" list="vinfastModelList"
+                                placeholder="Select or type VinFast model">
+                            <datalist id="vinfastModelList">
+                                <option value="VF 3"></option>
+                                <option value="VF 5 Plus"></option>
+                                <option value="VF e34"></option>
+                                <option value="VF 6"></option>
+                                <option value="VF 7"></option>
+                                <option value="VF 8"></option>
+                                <option value="VF 9"></option>
+                            </datalist>
+                        </div>
+                        <label id="dc250CompatibilityGroup" class="checkbox-field hidden">
+                            <input id="supportsDc250Input" type="checkbox">
+                            <span>Can the car battery take full advantage of 250kW charging?</span>
+                        </label>
+                    </div>
+                    <div class="vehicle-actions">
+                        <button id="saveVehicle">Save</button>
+                        <button id="closeModal">Cancel</button>
+                    </div>
+                </div>
+
+                <!-- Direction Info -->
+                <div id="direction-info" class="direction-info">
+                    <!-- Close button -->
+                    <span id="dClearBtn" class="clear-btn">✖</span>
+                    <!-- Direction information will be displayed here -->
+                    <!-- Vehicle Type -->
+                    <!-- <div class="vehicle-toggle">
+                        <button class="vehicle-btn active" data-type="car">🚗</button>
+                        <button class="vehicle-btn" data-type="bike">🏍️</button>
+                    </div> -->
+                    <!-- Vehicle Name -->
+                    <div id="vehicleNameDisplay" class="vehicle-name-display">No vehicle selected</div>
+                    <!-- Start -->
+                    <div class="input-row">
+                        <span class="icon">📍</span>
+                        <input id="startInput" placeholder="Start">
+                        <span class="dropdown-btn">▾</span>
+                        <!-- <div class="dDropdown" id="startDropdown">
+                        </div> -->
+                        <div id="startSuggestions" class="suggestions direction-suggestions"></div>
+                    </div>
+                    <!-- Destination -->
+                    <div class="input-row">
+                        <span class="icon">📍</span>
+                        <input id="destInput" placeholder="Destination">
+                        <span class="dropdown-btn">▾</span>
+                        <!-- <div class="dDropdown" id="destDropdown">
+                        </div> -->
+                        <div id="destSuggestions" class="suggestions direction-suggestions"></div>
+                    </div>
+                    <!-- Slider -->
+                    <div class="slider-row">
+                        <div>
+                            <span>Current battery 🔋</span>
+                            <span>(</span>
+                            <span id="battery-percent"></span>
+                            <span>)</span>
+                        </div>
+                        <input type="range" min="0" max="100" value="50" id="batterySlider">
+                    </div>
+                    <!-- Plan Route Button -->
+                    <button id="planRouteBtn" class="direction-btn" style="margin-top: 16px;">🗺️ Plan Route</button>
+                    <!-- Route information displayed in direction panel -->
+                    <div id="direction-route-info" class="search-result-list direction-route-info"></div>
+                </div>
+
+                <!-- History Info -->
+                <div id="history-info" class="history-info">
+                    <!-- Close button -->
+                    <span id="hClearBtn" class="clear-btn">✖</span>
+                    <!-- History information will be displayed here -->
+                    <h2 class="history-title">Search & Route History</h2>
+                    <div id="historyList"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Details Box -->
+    <div class="detailsBox hidden">
+        <div class="location" id="locationDetailCard" style="display: none;">
+            <button class="detail-close" aria-label="Close">✖</button>
+            <div class="detail-body">
+                <div class="detail-title" id="locationDetailTitle">Bến Thành Market</div>
+
+                <div class="detail-section">
+                    <div class="section-label">Address</div>
+                    <div class="section-value" id="locationDetailAddress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="modal-backdrop" class="backdrop"></div>
+    <div id="vehicleEdit-backdrop" class="vehicle-edit-backdrop"></div>
+
+    <button id="locateBtn">📍</button>
+
+    <script src="js/toast.js"></script>
+    <script src="js/map.js"></script>
+    <script src="/lib/logic/browser_data_store.js"></script>
+    <script src="js/data-freshness-gate.js"></script>
+    <script src="/lib/logic/client_route_planner.js"></script>
+    <script src="/lib/logic/aqi_refresh_control.js"></script>
+    <script src="js/pollution.js"></script>
+    <script src="js/location.js"></script>
+    <script src="js/routes.js"></script>
+    <script src="js/overlay-toggle.js"></script>
+    <script src="/js/live_reload.js"></script>
+    <script src="lib/APIs/open-meteo.js"></script>
+    <script src="/lib/logic/location_search.js"></script>
+    <script src="/lib/logic/local_db_control.js"></script>
+    <script src="/lib/logic/direction_logic.js"></script>
+    <script src="/lib/logic/charging_data_logic.js"></script>
+    <script src="js/menu.js"></script>
+
+</body>
+
+</html>

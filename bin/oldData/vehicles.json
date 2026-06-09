@@ -1,0 +1,64 @@
+{
+  "vehicles": [
+    {
+      "id": "1777456977925_bc8ccdj",
+      "brand": "Tesla",
+      "batteryPercent": 12,
+      "drivingRange": 123,
+      "year": null,
+      "model": null,
+      "createdAt": "2026-04-29T10:02:57.925Z",
+      "updatedAt": "2026-04-29T10:02:57.925Z"
+    },
+    {
+      "id": "1776778743911_gclexe2",
+      "brand": "VinFast",
+      "batteryPercent": 33,
+      "drivingRange": 22,
+      "year": null,
+      "model": null,
+      "createdAt": "2026-04-21T13:39:03.911Z",
+      "updatedAt": "2026-04-21T13:39:03.911Z"
+    },
+    {
+      "id": "1776743960050_vqndsnh",
+      "brand": "Tesla",
+      "batteryPercent": 35,
+      "drivingRange": 50,
+      "year": null,
+      "model": null,
+      "createdAt": "2026-04-21T03:59:20.050Z",
+      "updatedAt": "2026-04-21T03:59:33.003Z"
+    },
+    {
+      "id": "1776261929540_k9ncms0",
+      "brand": "Tesla",
+      "batteryPercent": 45,
+      "drivingRange": 50,
+      "year": null,
+      "model": null,
+      "createdAt": "2026-04-15T14:05:29.540Z",
+      "updatedAt": "2026-04-15T14:05:29.540Z"
+    },
+    {
+      "id": "1776246540751_1gqdaka",
+      "brand": "Tesla",
+      "batteryPercent": 100,
+      "drivingRange": 3131313,
+      "year": null,
+      "model": null,
+      "createdAt": "2026-04-15T09:49:00.750Z",
+      "updatedAt": "2026-04-15T14:05:21.370Z"
+    },
+    {
+      "id": "1776246508599_hp1jrkz",
+      "brand": "VinFast",
+      "batteryPercent": 100,
+      "drivingRange": 21312313,
+      "year": null,
+      "model": null,
+      "createdAt": "2026-04-15T09:48:28.599Z",
+      "updatedAt": "2026-04-15T09:48:28.599Z"
+    }
+  ]
+}

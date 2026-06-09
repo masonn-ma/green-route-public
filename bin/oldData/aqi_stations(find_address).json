@@ -1,0 +1,1425 @@
+{
+  "metadata": {
+    "generated_at": "2026-04-16T18:28:47.427Z",
+    "source_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city",
+    "region_prefix": "/vi/vietnam/ho-chi-minh-city/",
+    "expected_station_count": 53,
+    "scraped_station_count": 52,
+    "missing_station_count": 1,
+    "mapped_station_count": 52,
+    "unmapped_station_count": 0,
+    "unresolved_station_source_count": 1,
+    "historical_station_count": 2,
+    "estimated_missing_from_sources_count": 1,
+    "extra_station_count_from_mismatches": 0,
+    "contributor_count": 45,
+    "contributors_with_profile_count": 44,
+    "contributors_without_profile_count": 1,
+    "contributor_station_mismatch_count": 0,
+    "contributor_scrape_error_count": 0,
+    "station_page_coordinate_count": 52,
+    "coordinate_verification_match_count": 22,
+    "coordinate_verification_replaced_count": 30,
+    "coordinate_verification_added_count": 0,
+    "coordinate_lookup_fallback_count": 0,
+    "coordinate_verification_mismatch_count": 30,
+    "coordinate_lookup_count": 54,
+    "coordinate_lookup_with_coordinates_count": 54
+  },
+  "stations": [
+    {
+      "name": "285 Le Dai Hanh",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/285-le-dai-hanh",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/285-le-dai-hanh",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Tăng Phước Thắng"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/oaaslclxr"
+      ],
+      "osm_address": "nh, Phường 15, Phú Thọ, Hồ Chí Minh, Vietnam",
+      "latitude": 10.7648,
+      "longitude": 106.6552,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 129
+    },
+    {
+      "name": "Airvisual Outdoor VL",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/airvisual-outdoor-vl",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/airvisual-outdoor-vl",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "AirVisual Outdoor"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/tegqkwwht"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.8276,
+      "longitude": 106.6984,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 89213
+    },
+    {
+      "name": "AIS - CB CAMPUS",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ais-cb-campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ais-cb-campus",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "AIS IQ AIR"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/-9ei3vwlv"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.8055,
+      "longitude": 106.7371,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 8281
+    },
+    {
+      "name": "AIS Thu Thiem",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ais-thu-thiem",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ais-thu-thiem",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "AIS IQ AIR"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/-9ei3vwlv"
+      ],
+      "osm_address": "264 Mai Chí Thọ, Bình Trưng Đông, An Khánh, Hồ Chí Minh, Vietnam",
+      "latitude": 10.7891,
+      "longitude": 106.75,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 114
+    },
+    {
+      "name": "An Hoi Tay",
+      "aqi": 50,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/an-hoi-tay",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/an-hoi-tay",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Dino"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/pwbjfqmlm"
+      ],
+      "osm_address": "877 Quang Trung, Phường 14, An Hội Tây, Hồ Chí Minh, Vietnam",
+      "latitude": 10.8449,
+      "longitude": 106.6405,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 440
+    },
+    {
+      "name": "Bình Dương: số 593 Đại lộ Bình Dương, P. Hiệp Thành (KK)",
+      "aqi": 52,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/thu-dau-mot/binh-duong:-so-593-dai-lo-binh-duong-p-hiep-thanh-kk",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/thu-dau-mot/binh-duong:-so-593-dai-lo-binh-duong-p-hiep-thanh-kk",
+      "location_label": "Thu Dau Mot, Vietnam",
+      "contributor_names": [
+        "Northern Center for Environmental Monitoring"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/ncem"
+      ],
+      "osm_address": null,
+      "latitude": 10.9923,
+      "longitude": 106.6577,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "BIS EY&I Campus",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/bis-ey-i-campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/bis-ey-i-campus",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "BIS EY&I Campus"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/iopngakce"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.8081,
+      "longitude": 106.7328,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 173
+    },
+    {
+      "name": "BIS Junior campus",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/bis-junior-campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/bis-junior-campus",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "BIS Junior"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/mvd7crgth"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.8117,
+      "longitude": 106.7319,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 298
+    },
+    {
+      "name": "Celesta Rise",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/celesta-rise",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/celesta-rise",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Bleuwhale"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/s9r7kvuas"
+      ],
+      "osm_address": null,
+      "latitude": 10.7097,
+      "longitude": 106.7079,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "CF TOWER",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/cf-tower",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/cf-tower",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "CF Holdings"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/jp9tmyio4"
+      ],
+      "osm_address": "70 Phạm Ngọc Thạch, Phường 6, Xuân Hòa, Hồ Chí Minh, Vietnam",
+      "latitude": 10.7867,
+      "longitude": 106.692,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 27
+    },
+    {
+      "name": "Chung cu 4s Linh Dong",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/chung-cu-4s-linh-dong",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/chung-cu-4s-linh-dong",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Danh Nguyen"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/e0txfnr0s"
+      ],
+      "osm_address": "65 Đ. Số 30, trực thuộc, Hiệp Bình, Hồ Chí Minh, Vietnam",
+      "latitude": 10.8444,
+      "longitude": 106.7405,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 44
+    },
+    {
+      "name": "D7 St, Hoa Loi Residential Area, Hoa Phu Ward",
+      "aqi": 82,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/thu-dau-mot/d7-st-hoa-loi-residential-area-hoa-phu-ward",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/thu-dau-mot/d7-st-hoa-loi-residential-area-hoa-phu-ward",
+      "location_label": "Thu Dau Mot, Việt Nam",
+      "contributor_names": [
+        "Tri Pham"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/grt5ya3zh"
+      ],
+      "osm_address": null,
+      "latitude": 11.0993,
+      "longitude": 106.6915,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "Duong so 1",
+      "aqi": 50,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/duong-so-1",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/duong-so-1",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "Panoval Asia"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/6zbpz8qoa"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.6218,
+      "longitude": 106.7529,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 20767
+    },
+    {
+      "name": "Eastern International University",
+      "aqi": 68,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/thu-dau-mot/eastern-international-university",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/thu-dau-mot/eastern-international-university",
+      "location_label": "Thu Dau Mot, Việt Nam",
+      "contributor_names": [
+        "Industry 4.0 Innovation Center"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/a1pr15vlp"
+      ],
+      "osm_address": null,
+      "latitude": 11.054,
+      "longitude": 106.6664,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "EMASI NAM LONG SCHOOL",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/emasi-nam-long-school",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/emasi-nam-long-school",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "EMASI NL"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/fmmcj6-2s"
+      ],
+      "osm_address": "147 Số 8, Khu dân Cư Nam Long, Tân Thuận, Hồ Chí Minh 70000, Vietnam",
+      "latitude": 10.7453,
+      "longitude": 106.7343,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 61
+    },
+    {
+      "name": "EMPIRE CITY HCM",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/empire-city-hcm",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/empire-city-hcm",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "EMPIRE CITY HCM"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/yacei3zph"
+      ],
+      "osm_address": "2B Mai Chí Thọ, Thủ Thiêm, An Khánh, Hồ Chí Minh 70000, Vietnam",
+      "latitude": 10.7694,
+      "longitude": 106.7116,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 193
+    },
+    {
+      "name": "Golden Tree Hotel & Apartment",
+      "aqi": 28,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/golden-tree-hotel-apartment",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/golden-tree-hotel-apartment",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Golden Tree Apartment"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/xzr8aq9ks"
+      ],
+      "osm_address": "120 Hà Huy Tập, Tân Phong, Tân Hưng, Hồ Chí Minh 700000, Vietnam",
+      "latitude": 10.7265,
+      "longitude": 106.7097,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 20
+    },
+    {
+      "name": "Hang Duong Cetemery-CD",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/con-dao/hang-duong-cetemery-cd",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/con-dao/hang-duong-cetemery-cd",
+      "location_label": "Con Dao, Việt Nam",
+      "contributor_names": [
+        "Con Dao District"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/tu2o0thcb"
+      ],
+      "osm_address": null,
+      "latitude": 8.6928,
+      "longitude": 106.6145,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "HCM - FPT Thuduc",
+      "aqi": 58,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcm-fpt-thuduc",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcm-fpt-thuduc",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "FPT University"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/fptuniversity"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.8416,
+      "longitude": 106.8091,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 3121
+    },
+    {
+      "name": "HCM: Đ. Lê Hữu Kiều - P. Bình Trưng Tây - Quận 2 (Ngã ba Lê Hữu Kiểu và Trương Văn Bang) (KK)",
+      "aqi": 57,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/quan-hai/hcm:-d-le-huu-kieu-p-binh-trung-tay-quan-2-nga-ba-le-huu-kieu-va-truong-van-bang-kk",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/quan-hai/hcm:-d-le-huu-kieu-p-binh-trung-tay-quan-2-nga-ba-le-huu-kieu-va-truong-van-bang-kk",
+      "location_label": "Quan Hai, Việt Nam",
+      "contributor_names": [
+        "Northern Center for Environmental Monitoring"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/ncem"
+      ],
+      "osm_address": null,
+      "latitude": 10.7832,
+      "longitude": 106.7528,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "HCM: Khu Liên cơ quan Bộ Tài Nguyên và Môi Trường - số 20 Đ. Lý Chính Thắng (KK)",
+      "aqi": 47,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcm:-khu-lien-co-quan-bo-tai-nguyen-va-moi-truong-so-20-d-ly-chinh-thang-kk",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcm:-khu-lien-co-quan-bo-tai-nguyen-va-moi-truong-so-20-d-ly-chinh-thang-kk",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Northern Center for Environmental Monitoring"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/ncem"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.7823,
+      "longitude": 106.6834,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 951
+    },
+    {
+      "name": "HCMC Mystery",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcmc-mystery",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcmc-mystery",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "Air Quality"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/tehyzou-q"
+      ],
+      "osm_address": null,
+      "latitude": 10.7792,
+      "longitude": 106.7496,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "HCMUS-VNU 1",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcmus-vnu-1",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcmus-vnu-1",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "To Hien"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/wwyi6n4ua"
+      ],
+      "osm_address": "227 Nguyễn Văn Cừ, Phường 4, Chợ Quán, Hồ Chí Minh 700000, Vietnam",
+      "latitude": 10.7623,
+      "longitude": 106.6822,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 67
+    },
+    {
+      "name": "IQAir Vietnam - Saigon Pearl",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/iqair-vietnam-saigon-pearl",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/iqair-vietnam-saigon-pearl",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "IQAir Vietnam - Saigon Pearl"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/7tf6yg3ik"
+      ],
+      "osm_address": "92 Nguyễn Hữu Cảnh, Phường 22, Thạnh Mỹ Tây, Hồ Chí Minh 700001, Vietnam",
+      "latitude": 10.7905,
+      "longitude": 106.7187,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 62
+    },
+    {
+      "name": "ISHCMC - Secondary",
+      "aqi": 54,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-secondary",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-secondary",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "International School Ho Chi Minh City - Secondary Campus"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/m-34fwjb4"
+      ],
+      "osm_address": "1 Xuân Thủy, Thảo Điền, An Khánh, Hồ Chí Minh 700000, Vietnam",
+      "latitude": 10.77494,
+      "longitude": 106.68628,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 5528
+    },
+    {
+      "name": "ISHCMC – American Academy",
+      "aqi": 27,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-%E2%80%93-american-academy",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-%E2%80%93-american-academy",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "International School HCMC - American Academy (ISHCMC-AAVN)"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/gxrzfmjp2"
+      ],
+      "osm_address": "16 Võ Trường Toản, An Phú, An Khánh, Hồ Chí Minh, Vietnam",
+      "latitude": 10.8061,
+      "longitude": 106.7478,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 112
+    },
+    {
+      "name": "ISHCMC Primary Campus 2",
+      "aqi": 58,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-primary-campus-2",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-primary-campus-2",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "ISHCMC Primary Campus"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/0gh9v0heg"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.8054,
+      "longitude": 106.7473,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 1076
+    },
+    {
+      "name": "Kitty and Mice Channel",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/kitty-and-mice-channel",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/kitty-and-mice-channel",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "Kitty and Mice Channel"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/drtf5p7gc"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.8466,
+      "longitude": 106.6712,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 7454
+    },
+    {
+      "name": "La Petite Ecole - LPE SCHOOL",
+      "aqi": 49,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/thu-duc/la-petite-ecole-lpe-school",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/thu-duc/la-petite-ecole-lpe-school",
+      "location_label": "Thu Duc, Việt Nam",
+      "contributor_names": [
+        "LPE Infirmerie HCMC - French International School"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/pmyzllxq3"
+      ],
+      "osm_address": null,
+      "latitude": 10.8161,
+      "longitude": 106.7282,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "LFI DURAS - Gymnase",
+      "aqi": 64,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/lfi-duras-gymnase",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/lfi-duras-gymnase",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "Lycée Français International Marguerite Duras (LFI DURAS)"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/rq5huuxte"
+      ],
+      "osm_address": "260 Đường 11, Long Bình, Hồ Chí Minh, Vietnam",
+      "latitude": 10.8702,
+      "longitude": 106.8238,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 161
+    },
+    {
+      "name": "Long Station",
+      "aqi": 50,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/long-station",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/long-station",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Long Nguyen"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/vhbtgrxdz"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.7254,
+      "longitude": 106.7355,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 14114
+    },
+    {
+      "name": "Mieu cau Co Ong-BQL KDLQG CD",
+      "aqi": 50,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/con-dao/mieu-cau-co-ong-bql-kdlqg-cd",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/con-dao/mieu-cau-co-ong-bql-kdlqg-cd",
+      "location_label": "Con Dao, Việt Nam",
+      "contributor_names": [
+        "Con Dao District"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/tu2o0thcb"
+      ],
+      "osm_address": null,
+      "latitude": 8.7301,
+      "longitude": 106.6243,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "Mieu Tho dia- BQL KDLQG",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/con-dao/mieu-tho-dia-bql-kdlqg",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/con-dao/mieu-tho-dia-bql-kdlqg",
+      "location_label": "Con Dao, Việt Nam",
+      "contributor_names": [
+        "Con Dao District"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/tu2o0thcb"
+      ],
+      "osm_address": null,
+      "latitude": 8.6982,
+      "longitude": 106.6129,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "Nha Thuoc Hung Hanh",
+      "aqi": 54,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/nha-thuoc-hung-hanh",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/nha-thuoc-hung-hanh",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Lara"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/96eg-lhay"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.846,
+      "longitude": 106.7958,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 563
+    },
+    {
+      "name": "North London Collegiate School",
+      "aqi": 39,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/north-london-collegiate-school",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/north-london-collegiate-school",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "North London Collegiate School ho chi minh city (NLCS HCMC)"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/l1znt4jij"
+      ],
+      "osm_address": "214 Pasteur, Phường 6, Xuân Hòa, Hồ Chí Minh 70000, Vietnam",
+      "latitude": 10.7832,
+      "longitude": 106.6931,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 32
+    },
+    {
+      "name": "PPV",
+      "aqi": 64,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/tan-uyen/ppv",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/tan-uyen/ppv",
+      "location_label": "Tan Uyen, Vietnam",
+      "contributor_names": [
+        "Long Thanh"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/ulzijrsbr"
+      ],
+      "osm_address": null,
+      "latitude": 11.1257,
+      "longitude": 106.7819,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "Renaissance International School Saigon 2",
+      "aqi": 52,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/renaissance-international-school-saigon-2",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/renaissance-international-school-saigon-2",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Renaissance International School Saigon"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/dmiqlqtp7"
+      ],
+      "osm_address": "74 Đ. Nguyễn Thị Thập, Bình Thuận, Tân Thuận, Hồ Chí Minh 700000, Vietnam",
+      "latitude": 10.738,
+      "longitude": 106.7244,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 35
+    },
+    {
+      "name": "RMIT VIET NAM OUTDOOR",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/rmit-viet-nam-outdoor",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/rmit-viet-nam-outdoor",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "RMIT VN"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/7ceuoi-jk"
+      ],
+      "osm_address": "Main gate - Cổng chính, 702 Đường Nguyễn Văn Linh, Tân Hưng, Hồ Chí Minh 700000, Vietnam",
+      "latitude": 10.7296,
+      "longitude": 106.6946,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 83
+    },
+    {
+      "name": "Saigon Domaine Residences 2",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/saigon-domaine-residences-2",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/saigon-domaine-residences-2",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Le Thinh"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/olc5d7ge4"
+      ],
+      "osm_address": "1057 Binh Quoi street, Bình Quới, ward, Bình Quới, Hồ Chí Minh 700000, Vietnam",
+      "latitude": 10.8235,
+      "longitude": 106.7319,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 150
+    },
+    {
+      "name": "So's Home",
+      "aqi": 60,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/so-s-home",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/so-s-home",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Trần Trung"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/ea-vlpvoq"
+      ],
+      "osm_address": "Not found",
+      "latitude": 10.8658,
+      "longitude": 106.6638,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "Tan Phu Trung Industrial Park",
+      "aqi": 107,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/tan-phu-trung-industrial-park",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/tan-phu-trung-industrial-park",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Phong Hồ"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/1pfrgcubu"
+      ],
+      "osm_address": "QL22, Tân Phú Trung, Củ Chi, Hồ Chí Minh, Vietnam",
+      "latitude": 10.9259,
+      "longitude": 106.5245,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 3473
+    },
+    {
+      "name": "Thao Dien 1 Compound",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/thao-dien-1-compound",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/thao-dien-1-compound",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "marcin"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/lho4-tuwz"
+      ],
+      "osm_address": "146 Nguyễn Văn Hưởng, Thảo Điền, An Khánh, Hồ Chí Minh, Vietnam",
+      "latitude": 10.8129,
+      "longitude": 106.7267,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 46
+    },
+    {
+      "name": "Thay Tieu Canal",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/thay-tieu-canal",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/thay-tieu-canal",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Micheal"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/dd0v-xyop"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.7325,
+      "longitude": 106.7153,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 4281
+    },
+    {
+      "name": "The ABC International Nha Be Campus",
+      "aqi": 58,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-abc-international-nha-be-campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-abc-international-nha-be-campus",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "THE ABC International School"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/i32-naaun"
+      ],
+      "osm_address": "2 Đ. số 9, KDC, Nhà Bè, Hồ Chí Minh, Vietnam",
+      "latitude": 10.721185775924772,
+      "longitude": 106.70475482940675,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 56
+    },
+    {
+      "name": "The ABC International School Trung Son Campus",
+      "aqi": 49,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-abc-international-school-trung-son-campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-abc-international-school-trung-son-campus",
+      "location_label": "Thành phố Hồ Chí Minh, Việt Nam",
+      "contributor_names": [
+        "THE ABC International School"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/i32-naaun"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.734126734240053,
+      "longitude": 106.69174427571029,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 134
+    },
+    {
+      "name": "The American School",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-american-school",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-american-school",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "The American School"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/nfvwv3j5a"
+      ],
+      "osm_address": "Song Hành/6 ĐCT Thành phố Hồ Chí Minh - Long Thành - Dầu Giây, Bình Trưng Đông, Bình Trưng, Hồ Chí Minh 700000, Vietnam",
+      "latitude": 10.7945,
+      "longitude": 106.7638,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 29
+    },
+    {
+      "name": "The River Apartment",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-river-apartment",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-river-apartment",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Tk Sg"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/fp-tshl7o"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.7828,
+      "longitude": 106.7193,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 1852
+    },
+    {
+      "name": "Trung tam Y khoa Chuyen sau VIETHOPE",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/trung-tam-y-khoa-chuyen-sau-viethope",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/trung-tam-y-khoa-chuyen-sau-viethope",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Trung tâm Y khoa Chuyên sâu VIETHOPE"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/zqtluvshq"
+      ],
+      "osm_address": null,
+      "latitude": 10.7722,
+      "longitude": 106.6609,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "Truong Tieu hoc UTS Nam Sai Gon",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/truong-tieu-hoc-uts-nam-sai-gon",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/truong-tieu-hoc-uts-nam-sai-gon",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "AirVisual Outdoor"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/tegqkwwht"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.7245,
+      "longitude": 106.6474,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 6416
+    },
+    {
+      "name": "Truong Trung Tieu Hoc Viet Anh 2",
+      "aqi": 64,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/di-an/truong-trung-tieu-hoc-viet-anh-2",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/di-an/truong-trung-tieu-hoc-viet-anh-2",
+      "location_label": "Di An, Việt Nam",
+      "contributor_names": [
+        "mann chris"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/w-wwu7vge"
+      ],
+      "osm_address": null,
+      "latitude": 10.8895,
+      "longitude": 106.7649,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    },
+    {
+      "name": "Vinhomes Central Park 2",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/vinhomes-central-park-2",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/vinhomes-central-park-2",
+      "location_label": "Ho Chi Minh City, Việt Nam",
+      "contributor_names": [
+        "Nguyen"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/gkkmqs47j"
+      ],
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.7922,
+      "longitude": 106.7228,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_replaced_lookup",
+      "coordinate_lookup_distance_m": 112
+    },
+    {
+      "name": "Vũng Tàu: Đ. Huyền Trân Công Chúa - Phường 8 - TP Vũng Tàu",
+      "aqi": 45,
+      "last_updated": "2026-04-16T18:28:47.427Z",
+      "station_path": "/vi/vietnam/ho-chi-minh-city/phuoc-tho/vung-tau:-d-huyen-tran-cong-chua-phuong-8-tp-vung-tau",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/phuoc-tho/vung-tau:-d-huyen-tran-cong-chua-phuong-8-tp-vung-tau",
+      "location_label": "Thị Trấn Đất Đỏ, Việt Nam",
+      "contributor_names": [
+        "Northern Center for Environmental Monitoring"
+      ],
+      "contributor_profile_urls": [
+        "https://www.iqair.com/vi/profile/ncem"
+      ],
+      "osm_address": null,
+      "latitude": 10.4955,
+      "longitude": 107.2745,
+      "coordinate_last_updated": "2026-04-16T18:28:47.427Z",
+      "coordinate_source": "iqair_station_page",
+      "coordinate_verification_status": "verified_against_iqair_match",
+      "coordinate_lookup_distance_m": 0
+    }
+  ],
+  "unmapped_stations": [],
+  "unresolved_stations": [
+    {
+      "station_name": null,
+      "contributor_name": "Thomas Versteeg",
+      "contributor_type": "Anonymous",
+      "contributor_subtype": "Anonymous",
+      "profile_url": null,
+      "estimated_missing_station_count": 1,
+      "reason": "contributor_has_no_profile_url_on_city_overview",
+      "scraped_station_urls": []
+    }
+  ],
+  "contributor_station_mismatches": [],
+  "coordinate_verification_mismatches": [
+    {
+      "name": "285 Le Dai Hanh",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/285-le-dai-hanh",
+      "lookup_latitude": 10.764032,
+      "lookup_longitude": 106.6560829,
+      "iqair_latitude": 10.7648,
+      "iqair_longitude": 106.6552,
+      "distance_m": 129
+    },
+    {
+      "name": "Airvisual Outdoor VL",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/airvisual-outdoor-vl",
+      "lookup_latitude": 10.064123,
+      "lookup_longitude": 106.9491426,
+      "iqair_latitude": 10.8276,
+      "iqair_longitude": 106.6984,
+      "distance_m": 89213
+    },
+    {
+      "name": "AIS - CB CAMPUS",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ais-cb-campus",
+      "lookup_latitude": 10.731556,
+      "lookup_longitude": 106.7280691,
+      "iqair_latitude": 10.8055,
+      "iqair_longitude": 106.7371,
+      "distance_m": 8281
+    },
+    {
+      "name": "AIS Thu Thiem",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ais-thu-thiem",
+      "lookup_latitude": 10.7899744,
+      "lookup_longitude": 106.7505428,
+      "iqair_latitude": 10.7891,
+      "iqair_longitude": 106.75,
+      "distance_m": 114
+    },
+    {
+      "name": "An Hoi Tay",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/an-hoi-tay",
+      "lookup_latitude": 10.8445075,
+      "lookup_longitude": 106.6445119,
+      "iqair_latitude": 10.8449,
+      "iqair_longitude": 106.6405,
+      "distance_m": 440
+    },
+    {
+      "name": "BIS EY&I Campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/bis-ey-i-campus",
+      "lookup_latitude": 10.8090449,
+      "lookup_longitude": 106.7315473,
+      "iqair_latitude": 10.8081,
+      "iqair_longitude": 106.7328,
+      "distance_m": 173
+    },
+    {
+      "name": "BIS Junior campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/bis-junior-campus",
+      "lookup_latitude": 10.8090449,
+      "lookup_longitude": 106.7315473,
+      "iqair_latitude": 10.8117,
+      "iqair_longitude": 106.7319,
+      "distance_m": 298
+    },
+    {
+      "name": "Duong so 1",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/duong-so-1",
+      "lookup_latitude": 10.7396529,
+      "lookup_longitude": 106.6054579,
+      "iqair_latitude": 10.6218,
+      "iqair_longitude": 106.7529,
+      "distance_m": 20767
+    },
+    {
+      "name": "EMASI NAM LONG SCHOOL",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/emasi-nam-long-school",
+      "lookup_latitude": 10.7447581,
+      "lookup_longitude": 106.7343691,
+      "iqair_latitude": 10.7453,
+      "iqair_longitude": 106.7343,
+      "distance_m": 61
+    },
+    {
+      "name": "EMPIRE CITY HCM",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/empire-city-hcm",
+      "lookup_latitude": 10.7687521,
+      "lookup_longitude": 106.7132345,
+      "iqair_latitude": 10.7694,
+      "iqair_longitude": 106.7116,
+      "distance_m": 193
+    },
+    {
+      "name": "HCM - FPT Thuduc",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcm-fpt-thuduc",
+      "lookup_latitude": 10.8410041,
+      "lookup_longitude": 106.7805243,
+      "iqair_latitude": 10.8416,
+      "iqair_longitude": 106.8091,
+      "distance_m": 3121
+    },
+    {
+      "name": "HCM: Khu Liên cơ quan Bộ Tài Nguyên và Môi Trường - số 20 Đ. Lý Chính Thắng (KK)",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcm:-khu-lien-co-quan-bo-tai-nguyen-va-moi-truong-so-20-d-ly-chinh-thang-kk",
+      "lookup_latitude": 10.7796732,
+      "lookup_longitude": 106.6916838,
+      "iqair_latitude": 10.7823,
+      "iqair_longitude": 106.6834,
+      "distance_m": 951
+    },
+    {
+      "name": "HCMUS-VNU 1",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/hcmus-vnu-1",
+      "lookup_latitude": 10.7628356,
+      "lookup_longitude": 106.6824824,
+      "iqair_latitude": 10.7623,
+      "iqair_longitude": 106.6822,
+      "distance_m": 67
+    },
+    {
+      "name": "IQAir Vietnam - Saigon Pearl",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/iqair-vietnam-saigon-pearl",
+      "lookup_latitude": 10.7910047,
+      "lookup_longitude": 106.7184597,
+      "iqair_latitude": 10.7905,
+      "iqair_longitude": 106.7187,
+      "distance_m": 62
+    },
+    {
+      "name": "ISHCMC - Secondary",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-secondary",
+      "lookup_latitude": 10.8027419,
+      "lookup_longitude": 106.7282304,
+      "iqair_latitude": 10.77494,
+      "iqair_longitude": 106.68628,
+      "distance_m": 5528
+    },
+    {
+      "name": "ISHCMC – American Academy",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-%E2%80%93-american-academy",
+      "lookup_latitude": 10.8052753,
+      "lookup_longitude": 106.7472153,
+      "iqair_latitude": 10.8061,
+      "iqair_longitude": 106.7478,
+      "distance_m": 112
+    },
+    {
+      "name": "ISHCMC Primary Campus 2",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/ishcmc-primary-campus-2",
+      "lookup_latitude": 10.8042648,
+      "lookup_longitude": 106.7375181,
+      "iqair_latitude": 10.8054,
+      "iqair_longitude": 106.7473,
+      "distance_m": 1076
+    },
+    {
+      "name": "Kitty and Mice Channel",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/kitty-and-mice-channel",
+      "lookup_latitude": 10.7813338,
+      "lookup_longitude": 106.6556207,
+      "iqair_latitude": 10.8466,
+      "iqair_longitude": 106.6712,
+      "distance_m": 7454
+    },
+    {
+      "name": "LFI DURAS - Gymnase",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/lfi-duras-gymnase",
+      "lookup_latitude": 10.8708704,
+      "lookup_longitude": 106.82511,
+      "iqair_latitude": 10.8702,
+      "iqair_longitude": 106.8238,
+      "distance_m": 161
+    },
+    {
+      "name": "Long Station",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/long-station",
+      "lookup_latitude": 10.6136386,
+      "lookup_longitude": 106.7967327,
+      "iqair_latitude": 10.7254,
+      "iqair_longitude": 106.7355,
+      "distance_m": 14114
+    },
+    {
+      "name": "Nha Thuoc Hung Hanh",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/nha-thuoc-hung-hanh",
+      "lookup_latitude": 10.8493008,
+      "lookup_longitude": 106.7918922,
+      "iqair_latitude": 10.846,
+      "iqair_longitude": 106.7958,
+      "distance_m": 563
+    },
+    {
+      "name": "RMIT VIET NAM OUTDOOR",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/rmit-viet-nam-outdoor",
+      "lookup_latitude": 10.7292848,
+      "lookup_longitude": 106.6939146,
+      "iqair_latitude": 10.7296,
+      "iqair_longitude": 106.6946,
+      "distance_m": 83
+    },
+    {
+      "name": "Saigon Domaine Residences 2",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/saigon-domaine-residences-2",
+      "lookup_latitude": 10.8230841,
+      "lookup_longitude": 106.7305911,
+      "iqair_latitude": 10.8235,
+      "iqair_longitude": 106.7319,
+      "distance_m": 150
+    },
+    {
+      "name": "Tan Phu Trung Industrial Park",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/tan-phu-trung-industrial-park",
+      "lookup_latitude": 10.9266034,
+      "lookup_longitude": 106.5563046,
+      "iqair_latitude": 10.9259,
+      "iqair_longitude": 106.5245,
+      "distance_m": 3473
+    },
+    {
+      "name": "Thay Tieu Canal",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/thay-tieu-canal",
+      "lookup_latitude": 10.7615288,
+      "lookup_longitude": 106.6895603,
+      "iqair_latitude": 10.7325,
+      "iqair_longitude": 106.7153,
+      "distance_m": 4281
+    },
+    {
+      "name": "The ABC International Nha Be Campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-abc-international-nha-be-campus",
+      "lookup_latitude": 10.7216598,
+      "lookup_longitude": 106.7049319,
+      "iqair_latitude": 10.721185775924772,
+      "iqair_longitude": 106.70475482940675,
+      "distance_m": 56
+    },
+    {
+      "name": "The ABC International School Trung Son Campus",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-abc-international-school-trung-son-campus",
+      "lookup_latitude": 10.7330793,
+      "lookup_longitude": 106.6911361,
+      "iqair_latitude": 10.734126734240053,
+      "iqair_longitude": 106.69174427571029,
+      "distance_m": 134
+    },
+    {
+      "name": "The River Apartment",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/the-river-apartment",
+      "lookup_latitude": 10.7666111,
+      "lookup_longitude": 106.7232685,
+      "iqair_latitude": 10.7828,
+      "iqair_longitude": 106.7193,
+      "distance_m": 1852
+    },
+    {
+      "name": "Truong Tieu hoc UTS Nam Sai Gon",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/truong-tieu-hoc-uts-nam-sai-gon",
+      "lookup_latitude": 10.7758992,
+      "lookup_longitude": 106.6740794,
+      "iqair_latitude": 10.7245,
+      "iqair_longitude": 106.6474,
+      "distance_m": 6416
+    },
+    {
+      "name": "Vinhomes Central Park 2",
+      "station_url": "https://www.iqair.com/vi/vietnam/ho-chi-minh-city/ho-chi-minh-city/vinhomes-central-park-2",
+      "lookup_latitude": 10.7931917,
+      "lookup_longitude": 106.7225961,
+      "iqair_latitude": 10.7922,
+      "iqair_longitude": 106.7228,
+      "distance_m": 112
+    }
+  ],
+  "historical_stations": [
+    {
+      "name": "IGS-HCMC",
+      "osm_address": "253/11 (251A, Lương Định Của, An Phú, An Khánh, Hồ Chí Minh 700000, Vietnam",
+      "latitude": 10.7904738,
+      "longitude": 106.747943,
+      "last_updated": "2026-03-31T21:17:50.493Z"
+    },
+    {
+      "name": "Saint Ange Elementary School",
+      "osm_address": "Address not fully resolved, but location found.",
+      "latitude": 10.8171006,
+      "longitude": 106.7297758,
+      "last_updated": "2026-03-31T21:17:26.699Z"
+    }
+  ]
+}

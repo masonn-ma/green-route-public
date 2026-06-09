@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>GreenRoute HCMC - Route Planner</title>
+    <meta name="theme-color" content="#16a34a">
+    <meta name="description"
+        content="GreenRoute HCMC route planner with pollution-aware routing, AQI overlays, and cleaner travel options.">
+    <meta name="application-name" content="GreenRoute">
+    <meta name="robots" content="index,follow">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="GreenRoute">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="msapplication-TileColor" content="#16a34a">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="GreenRoute">
+    <meta property="og:title" content="GreenRoute HCMC - Route Planner">
+    <meta property="og:description"
+        content="Pollution-aware routing with AQI overlays and EV-friendly planning in Ho Chi Minh City.">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="GreenRoute HCMC - Route Planner">
+    <meta name="twitter:description"
+        content="Pollution-aware routing with AQI overlays and EV-friendly planning in Ho Chi Minh City.">
+
+    <link rel="icon" href="/favicons/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #2ecc71;
+            --secondary: #27ae60;
+            --dark: #2c3e50;
+            --light: #ecf0f1;
+            --glass: rgba(255, 255, 255, 0.9);
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            font-family: 'Inter', sans-serif;
+            overflow: hidden;
+        }
+
+        #map {
+            height: 100%;
+            width: 100%;
+            z-index: 1;
+        }
+
+        .search-panel {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 380px;
+            max-width: 90%;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            padding: 24px;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        label {
+            font-size: 12px;
+            font-weight: 600;
+            color: #7f8c8d;
+            text-transform: uppercase;
+        }
+
+        input {
+            padding: 12px 14px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus {
+            border-color: var(--primary);
+        }
+
+        button.primary-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.1s;
+            box-shadow: 0 4px 10px rgba(46, 204, 113, 0.3);
+        }
+
+        button.primary-btn:hover {
+            background: var(--secondary);
+        }
+
+        button.primary-btn:active {
+            transform: scale(0.98);
+        }
+
+        button.secondary-btn {
+            background: #ffffff;
+            color: var(--dark);
+            border: 1px solid #d7dee4;
+            padding: 12px 14px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: border-color 0.2s, background 0.2s;
+        }
+
+        button.secondary-btn:hover {
+            border-color: #9fb6c8;
+            background: #f7fbfc;
+        }
+
+        button.secondary-btn.active {
+            border-color: #16a085;
+            background: rgba(22, 160, 133, 0.08);
+            color: #0f6d5b;
+        }
+
+        .stats-panel {
+            display: none;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px solid #eee;
+        }
+
+        .route-options {
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .route-status {
+            display: none;
+            padding: 10px 12px;
+            border-radius: 12px;
+            background: rgba(44, 62, 80, 0.08);
+            color: #51606f;
+            font-size: 12px;
+            line-height: 1.4;
+        }
+
+        .route-option-btn {
+            width: 100%;
+            border: 1px solid #dfe6e9;
+            border-radius: 12px;
+            background: #ffffff;
+            padding: 12px 14px;
+            text-align: left;
+            cursor: pointer;
+            transition: border-color 0.2s, box-shadow 0.2s, transform 0.1s;
+        }
+
+        .route-option-btn:hover {
+            border-color: #a3d9ba;
+            box-shadow: 0 4px 12px rgba(39, 174, 96, 0.12);
+        }
+
+        .route-option-btn.active {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.15);
+        }
+
+        .route-option-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--dark);
+        }
+
+        .route-option-meta {
+            display: block;
+            margin-top: 4px;
+            font-size: 12px;
+            color: #7f8c8d;
+        }
+
+        .route-option-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px 6px;
+            border-radius: 999px;
+            background: rgba(22, 160, 133, 0.12);
+            color: #0f6d5b;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .stat-label {
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+
+        .stat-value {
+            font-weight: 700;
+            color: var(--dark);
+            font-size: 16px;
+        }
+
+        #results-list {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: white;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            margin-top: 8px;
+            max-height: 200px;
+            overflow-y: auto;
+            z-index: 1001;
+            display: none;
+        }
+
+        .result-item {
+            padding: 10px 14px;
+            cursor: pointer;
+            border-bottom: 1px solid #f9f9f9;
+            font-size: 13px;
+        }
+
+        .result-item:hover {
+            background: #f0fff0;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 480px) {
+            .search-panel {
+                top: 10px;
+                left: 10px;
+                right: 10px;
+                width: auto;
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="search-panel">
+        <h1>🌱 GreenRoute HCMC</h1>
+
+        <div class="input-group">
+            <label>Origin</label>
+            <div style="position: relative;">
+                <input type="text" id="origin-input" placeholder="Search from (e.g. District 1)" autocomplete="off">
+                <div id="origin-results" class="results-dropdown"></div>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Destination</label>
+            <div style="position: relative;">
+                <input type="text" id="dest-input" placeholder="Where to?" autocomplete="off">
+                <div id="dest-results" class="results-dropdown"></div>
+            </div>
+        </div>
+
+        <button class="primary-btn" id="plan-btn">Plan Route</button>
+        <button class="secondary-btn" id="aqi-toggle-btn" type="button">Show AQI Zones</button>
+        <button class="secondary-btn" id="debug-toggle-btn" type="button">Debug Mode: Off</button>
+
+        <div class="route-options" id="route-options"></div>
+        <div class="route-status" id="route-status"></div>
+
+        <div class="stats-panel" id="stats-panel">
+            <div class="stat-item">
+                <span class="stat-label">Selected Route</span>
+                <span class="stat-value" id="route-label-val">--</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Estimated Distance</span>
+                <span class="stat-value" id="dist-val">-- km</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Estimated Time</span>
+                <span class="stat-value" id="time-val">-- mins</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Average AQI</span>
+                <span class="stat-value" id="aqi-val">--</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Pollution Weight</span>
+                <span class="stat-value" id="aqi-weight-val">--</span>
+            </div>
+            <div class="stat-item" data-debug-row="true" style="display: none;">
+                <span class="stat-label">Hotspot Groups</span>
+                <span class="stat-value" id="hotspot-groups-val">--</span>
+            </div>
+            <div class="stat-item" data-debug-row="true" style="display: none;">
+                <span class="stat-label">Hotspot Peak AQI</span>
+                <span class="stat-value" id="hotspot-peak-val">--</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="/js/live-reload.js"></script>
+
+    <script>
+        window.greenRouteBuildApiUrl = function (path) {
+            const apiBase = typeof window.greenRouteApiBaseUrl === 'string'
+                ? window.greenRouteApiBaseUrl
+                : '';
+
+            return `${apiBase}${path}`;
+        };
+
+        // Test-page specific location search override used by the Leaflet harness.
+        window.greenRouteLocationSearch = async function (query) {
+            if (!query || query.length < 3) return [];
+            try {
+                // 1. Google Search/Maps URL extraction fallback
+                const regexGoogleMaps = /@(-?\d+\.\d+),(-?\d+\.\d+)/;
+                const match = query.match(regexGoogleMaps) || query.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/);
+
+                if (match) {
+                    const lat = parseFloat(match[1]);
+                    const lon = parseFloat(match[2]);
+                    const reverseUrl = `https://nominatim.openstreetmap.org/reverse?lat=${lat}&lon=${lon}&format=json`;
+                    const reverseRes = await fetch(reverseUrl);
+                    const reverseData = await reverseRes.json();
+
+                    return [{
+                        lat: lat,
+                        lon: lon,
+                        display_name: (reverseData && !reverseData.error) ? reverseData.display_name : `Pasted Location: ${lat}, ${lon}`,
+                        source: 'Google',
+                        type: 'house'
+                    }];
+                }
+
+                // 2. Primary Nominatim search with boundaries (Bounded HCMC)
+                const HCMC_BOUNDS = '106.35,11.15,107.05,10.35';
+                const osmUrl = `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(query)}&format=json&limit=5&addressdetails=1&viewbox=${HCMC_BOUNDS}&bounded=1`;
+
+                const osmRes = await fetch(osmUrl);
+                const osmData = await osmRes.json();
+
+                let results = [];
+                if (osmData.length > 0) {
+                    results = osmData.map(r => ({
+                        lat: parseFloat(r.lat),
+                        lon: parseFloat(r.lon),
+                        display_name: r.display_name,
+                        source: 'OSM',
+                        type: r.type
+                    }));
+                }
+
+                // 3. Extract lat/lon from Google Search Scraper if Nominatim misses the house number
+                const hasNumbers = /\d/.test(query);
+                const isBroad = results.length > 0 && ['highway', 'suburb', 'city', 'administrative', 'tertiary', 'primary', 'secondary'].includes(results[0].type);
+
+                if (results.length === 0 || (isBroad && hasNumbers)) {
+                    // Try fallback via Backend (for zero-auth scraper)
+                    let url = window.greenRouteBuildApiUrl(`/api/geocode?q=${encodeURIComponent(query)}`);
+                    try {
+                        const appJsUserLoc = this && this.userLocation ? this.userLocation : null;
+                        if (appJsUserLoc) url += `&lat=${appJsUserLoc.lat}&lon=${appJsUserLoc.lon}`;
+                    } catch (e) { }
+
+                    const res = await fetch(url);
+                    const fallbackData = await res.json();
+
+                    // If fallback found from Google, extract Lat/Long and format via Nominatim reverse geocode
+                    for (let r of fallbackData) {
+                        if (r.source === 'google-search') {
+                            try {
+                                const revUrl = `https://nominatim.openstreetmap.org/reverse?lat=${r.lat}&lon=${r.lon}&format=json`;
+                                const revRes = await fetch(revUrl);
+                                const revData = await revRes.json();
+                                if (revData && !revData.error) {
+                                    r.display_name = revData.display_name;
+                                    r.source = 'Google Extract';
+                                }
+                            } catch (e) { }
+                            results.unshift(r); // Put the high-accuracy google result at the very top!
+                        }
+                    }
+                }
+
+                return results;
+
+            } catch (err) {
+                console.error('Search error:', err);
+                return [];
+            }
+        };
+    </script>
+
+    <script src="/lib/logic/browser_data_store.js"></script>
+    <script src="/lib/logic/client_route_planner.js"></script>
+    <script src="/lib/logic/aqi_refresh_control.js"></script>
+    <script type="module">
+        import { GreenRouteMap } from "../js/app.js";
+
+        window.greenRouteApiBaseUrl = typeof window.greenRouteApiBaseUrl === 'string'
+            ? window.greenRouteApiBaseUrl
+            : '';
+
+        const app = new GreenRouteMap('map');
+        app.searchLocation = window.greenRouteLocationSearch.bind(app);
+        app.init();
+        window.greenRouteApp = app;
+    </script>
+</body>
+
+</html>

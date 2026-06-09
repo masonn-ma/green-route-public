@@ -1,0 +1,37 @@
+{
+  "name": "group-project-shin-ramyun",
+  "version": "1.0.0",
+  "description": "[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/4V-JzE08)",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node index.js",
+    "dev": "nodemon --ignore bin/oldData/*.json index.js",
+    "scrape": "node lib/scripts/scraper.js",
+    "scrape-vinfast": "node lib/scripts/vinfast_crawler.js && node lib/scripts/vinfast_data_processor.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/masonn-ma/green-route-public.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RMIT-Vietnam-Teaching/group-project-shin-ramyun/issues"
+  },
+  "homepage": "https://github.com/RMIT-Vietnam-Teaching/group-project-shin-ramyun#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "leaflet.markercluster": "^1.5.3",
+    "node-fetch": "^2.7.0",
+    "playwright": "^1.59.0",
+    "puppeteer": "^24.40.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

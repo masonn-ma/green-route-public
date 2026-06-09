@@ -1,0 +1,27 @@
+# Ignore node_modules and environment files
+node_modules/
+.env
+.env.local
+.env.*.local
+dist/
+build/
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+coverage/
+.next/
+out/
+.turbo/
+*.log
+.DS_Store
+package-lock.json
+full_locators.json
+package-lock.json
+
+# Ignore data directory
+data/

@@ -1,0 +1,264 @@
+{
+  "stations": [
+    {
+      "name": "285 Le Dai Hanh",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Airvisual Outdoor VL",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "AIS - CB CAMPUS",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "AIS Thu Thiem",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "An Hoi Tay",
+      "aqi": 50,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Bình Dương: số 593 Đại lộ Bình Dương, P. Hiệp Thành (KK)",
+      "aqi": 52,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "BIS EY&I Campus",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "BIS Junior campus",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Celesta Rise",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "CF TOWER",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Chung cu 4s Linh Dong",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "D7 St, Hoa Loi Residential Area, Hoa Phu Ward",
+      "aqi": 82,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Duong so 1",
+      "aqi": 50,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Eastern International University",
+      "aqi": 68,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "EMASI NAM LONG SCHOOL",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "EMPIRE CITY HCM",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Golden Tree Hotel & Apartment",
+      "aqi": 28,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Hang Duong Cetemery-CD",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "HCM - FPT Thuduc",
+      "aqi": 58,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "HCM: Đ. Lê Hữu Kiều - P. Bình Trưng Tây - Quận 2 (Ngã ba Lê Hữu Kiểu và Trương Văn Bang) (KK)",
+      "aqi": 57,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "HCM: Khu Liên cơ quan Bộ Tài Nguyên và Môi Trường - số 20 Đ. Lý Chính Thắng (KK)",
+      "aqi": 47,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "HCMC Mystery",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "HCMUS-VNU 1",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "IQAir Vietnam - Saigon Pearl",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "ISHCMC - Secondary",
+      "aqi": 54,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "ISHCMC – American Academy",
+      "aqi": 27,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "ISHCMC Primary Campus 2",
+      "aqi": 58,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Kitty and Mice Channel",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "La Petite Ecole - LPE SCHOOL",
+      "aqi": 49,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "LFI DURAS - Gymnase",
+      "aqi": 64,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Long Station",
+      "aqi": 50,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Mieu cau Co Ong-BQL KDLQG CD",
+      "aqi": 50,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Mieu Tho dia- BQL KDLQG",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Nha Thuoc Hung Hanh",
+      "aqi": 54,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "North London Collegiate School",
+      "aqi": 39,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "PPV",
+      "aqi": 64,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Renaissance International School Saigon 2",
+      "aqi": 52,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "RMIT VIET NAM OUTDOOR",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Saigon Domaine Residences 2",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "So's Home",
+      "aqi": 60,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Tan Phu Trung Industrial Park",
+      "aqi": 107,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Thao Dien 1 Compound",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Thay Tieu Canal",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "The ABC International Nha Be Campus",
+      "aqi": 58,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "The ABC International School Trung Son Campus",
+      "aqi": 49,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "The American School",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "The River Apartment",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Trung tam Y khoa Chuyen sau VIETHOPE",
+      "aqi": 55,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Truong Tieu hoc UTS Nam Sai Gon",
+      "aqi": 53,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Truong Trung Tieu Hoc Viet Anh 2",
+      "aqi": 64,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Vinhomes Central Park 2",
+      "aqi": 56,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    },
+    {
+      "name": "Vũng Tàu: Đ. Huyền Trân Công Chúa - Phường 8 - TP Vũng Tàu",
+      "aqi": 45,
+      "last_updated": "2026-04-16T18:28:47.427Z"
+    }
+  ]
+}

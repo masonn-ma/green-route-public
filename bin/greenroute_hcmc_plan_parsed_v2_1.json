@@ -1,0 +1,1493 @@
+{
+  "source": {
+    "title": "Project Plan Shortened",
+    "source_file": "Project Plan Shortened.docx",
+    "parsed_on": "2026-03-29",
+    "parser_note": "Structured extraction of the uploaded capstone plan into a machine-readable project file.",
+    "version": "2.1.0",
+    "updated_on": "2026-03-29",
+    "revision_goal": "Alignment revision that keeps client persistence centered on LocalStorage for the privacy-first MVP and adds an explicit AQI harvesting method.",
+    "changes_applied": [
+      "Made AQI acquisition strategy explicit for HCMC station coverage.",
+      "Added formal grid generation, route scoring, and route candidate generation rules.",
+      "Added battery feasibility formulas and threshold-based trip classification.",
+      "Added charging-station filtering and ranking logic for forward-progress recommendations.",
+      "Added explicit data schemas, backend endpoints, UI states, caches, fallbacks, and test benchmarks.",
+      "Clarified architecture boundaries between web client, backend server, and Android WebView shell.",
+      "Re-centered client-side persistence on LocalStorage to better match the privacy-first wording in the project plan.",
+      "Added an explicit AQI harvesting method section describing backend-only collection, normalization, deduplication, scheduling, and fallback behavior for HCMC station coverage."
+    ]
+  },
+  "project": {
+    "name": "GreenRoute HCMC",
+    "tagline": "EV-focused route guidance with battery feasibility, charging-stop recommendation, and air-quality awareness.",
+    "platforms": [
+      "Web application",
+      "Android application (WebView wrapper around the web app)"
+    ],
+    "pilot_area": "Ho Chi Minh City, Vietnam",
+    "primary_vehicle_focus": [
+      "Electric motorbikes",
+      "Electric scooters"
+    ],
+    "secondary_user_group": [
+      "Non-EV users who want lower-pollution route options"
+    ]
+  },
+  "executive_summary": {
+    "summary": "GreenRoute HCMC is a proposed EV-oriented route guidance system for Android and web. It focuses on route feasibility, battery range, charging accessibility, and local air-quality conditions instead of optimizing only for shortest or fastest travel.",
+    "why_now": [
+      "Vietnam has committed to net-zero emissions by 2050.",
+      "Vietnam entered the Just Energy Transition Partnership with the EU and other partners.",
+      "Ho Chi Minh City is pursuing electric and green-energy transport through an electrification roadmap for buses and motorbike-based services."
+    ],
+    "mvp_positioning": [
+      "Pilot-area MVP in Ho Chi Minh City",
+      "Focus on electric two-wheelers",
+      "Backend designed for future expansion to interprovincial trips",
+      "Uses external routing and air-quality services plus custom battery-feasibility and charging-stop logic",
+      "Privacy-conscious approach with personal trip data stored locally on the user device/browser"
+    ]
+  },
+  "problem_statement": {
+    "core_problem": "Traditional navigation answers which route is fastest, but EV riders also need to know whether the destination is reachable with the remaining battery, how far the vehicle can travel based on model and current charge, and which charging or battery-swap stop best supports continued progress toward the destination.",
+    "local_relevance": [
+      "Electric two-wheelers are becoming more common in Ho Chi Minh City.",
+      "Trips are often dense, stop-and-go, and time-sensitive.",
+      "Air pollution and green-transport targets make battery-aware and lower-pollution routing locally meaningful."
+    ],
+    "gap_in_current_tools": [
+      "Navigation, charging-station lookup, air-quality information, and vehicle battery/range estimation are spread across separate products.",
+      "Users must switch between multiple apps before deciding how to travel."
+    ],
+    "proposed_solution": "Unify route choice, battery sufficiency estimation, charging-stop guidance, and air-quality awareness into a single system."
+  },
+  "objectives": [
+    "Develop an Android and web-based EV route guidance system for a pilot area in Ho Chi Minh City, with backend architecture extensible to interprovincial trips.",
+    "Estimate remaining travel distance based on selected EV model and current battery percentage.",
+    "Classify trip feasibility into directly reachable, near limit, or requiring a charging stop.",
+    "Generate three user-selectable route choices: Optimal Route, Alternative Route, and Lower-Pollution Route.",
+    "Recommend a reachable charging or battery-swap point that supports continued forward progress toward the destination.",
+    "Display AQI information by area and incorporate AQI-based weighting into route scoring.",
+    "Maintain a privacy-conscious local trip log containing route choice, battery sufficiency result, charging-stop recommendation, and completed trip summary."
+  ],
+  "scope": {
+    "included": [
+      "Web-based and Android platforms for EV route guidance and map-based visualization",
+      "Route planning based on destination, vehicle model, and current battery percentage",
+      "Vehicle range estimation and battery-feasibility checking",
+      "Reachable charging or battery-swap recommendation within a forward travel corridor toward the destination",
+      "Three route comparison modes: Optimal Route, Alternative Route, Lower-Pollution Route",
+      "AQI map overlay by district or zone using external air-quality data",
+      "Trip history/log stored locally on device or browser",
+      "Integration with external routing, geocoding, map, and AQI services"
+    ],
+    "excluded": [
+      "Full commercial-grade turn-by-turn navigation comparable to Google Maps or Waze",
+      "Real-time charger booking, payment, or occupancy guarantees",
+      "Direct integration with vehicle hardware, telematics, or battery-management systems",
+      "High-accuracy street-level pollution modeling or pollution forecasting",
+      "Advanced live traffic prediction",
+      "Native iOS application",
+      "Nationwide deployment in the MVP stage",
+      "Development of a custom routing engine from scratch"
+    ]
+  },
+  "product_features": {
+    "core_features": [
+      {
+        "id": 1,
+        "name": "Battery-aware route guidance",
+        "description": "Users enter origin, destination, current battery percentage, and vehicle model. The system estimates whether the destination is directly reachable before finalizing route guidance."
+      },
+      {
+        "id": 2,
+        "name": "Three route choices",
+        "description": "Provide Optimal Route, Alternative Route, and Lower-Pollution Route. The pollution-aware option should remain practical and not override battery feasibility."
+      },
+      {
+        "id": 3,
+        "name": "Vehicle model and reachable-distance estimation",
+        "description": "Estimate remaining travel distance using the selected EV model and the user's current battery percentage."
+      },
+      {
+        "id": 4,
+        "name": "Forward-direction charging or battery-swap recommendation",
+        "description": "Recommend reachable charging/swap points that continue progress toward the destination and avoid unnecessary backtracking or side detours."
+      },
+      {
+        "id": 5,
+        "name": "AQI overlay and pollution-aware scoring",
+        "description": "Display AQI by district or selected zone and use AQI to influence the Lower-Pollution Route calculation."
+      },
+      {
+        "id": 6,
+        "name": "Trip log and travel summary",
+        "description": "Store previous trip plans and completed journeys locally on the user's device or browser."
+      }
+    ],
+    "planned_enhancements": [
+      "Weather-aware range adjustment",
+      "Live charger availability or charger filters",
+      "Offline route access",
+      "Safety alerts for crash-prone road segments or route hazards",
+      "Lane guidance near complex intersections and major turns",
+      "Destination-side convenience features such as parking, charger amenities, or rest reminders"
+    ]
+  },
+  "success_metrics": {
+    "schedule": [
+      "Project completed within the approved capstone timeline",
+      "Major milestones for analysis, design, implementation, testing, and demonstration completed on schedule"
+    ],
+    "scope": [
+      "Final system includes vehicle-model-based range estimation",
+      "Final system includes three route choices",
+      "Final system includes charging or battery-swap recommendation",
+      "Final system includes AQI overlay",
+      "Final system includes trip log"
+    ],
+    "quality_and_reliability": [
+      "All core user flows pass planned functional tests",
+      "No unresolved critical defects remain at final testing",
+      "Battery-feasibility classification works in benchmark scenarios for directly reachable, near-limit, and charging-required trips",
+      "Charging-stop recommendation is both reachable and within the defined forward travel corridor in benchmark scenarios"
+    ],
+    "performance": [
+      "Route guidance returned within about 5 seconds or less under normal demo conditions in the pilot zone",
+      "Core map interactions and trip-planning screens operate smoothly on a standard Android device"
+    ],
+    "user_effectiveness_and_satisfaction": [
+      "At least 80% of users can complete key tasks without assistance",
+      "User feedback indicates the system is understandable, practical, and useful for EV travel planning",
+      "Supervisors and testers agree the final system demonstrates a realistic solution to the stated problem",
+      "Users can clearly distinguish directly reachable, near-limit, and charging-required feasibility states"
+    ],
+    "engineering_validation": [
+      "Warm-cache route planning response should be 5 seconds or less for benchmark trips in the pilot area.",
+      "Cold-cache route planning response should remain within 8 seconds under normal demo conditions.",
+      "Feasibility classification accuracy should reach at least 90% on the benchmark scenario pack.",
+      "Recommended charging/swap stop must be reachable while preserving the configured reserve buffer in benchmark cases.",
+      "Lower-pollution route should not exceed the configured practicality threshold unless the user explicitly relaxes it."
+    ]
+  },
+  "technology_stack": {
+    "frontend": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Leaflet",
+      "Fetch API",
+      "LocalStorage"
+    ],
+    "backend": [
+      "Node.js",
+      "ExpressJS",
+      "REST endpoints returning JSON"
+    ],
+    "routing_and_maps": [
+      "OpenStreetMap",
+      "OSRM",
+      "Nominatim",
+      "Overpass API"
+    ],
+    "environmental_data": [
+      "IQAir",
+      "Open-Meteo"
+    ],
+    "mobile_delivery": [
+      "Android WebView"
+    ],
+    "deployment": [
+      "Render"
+    ],
+    "architecture_modules": [
+      "Web client for UI and local persistence",
+      "ExpressJS API server for data aggregation, scoring, and third-party proxying",
+      "Android WebView shell for packaging the web app on Android"
+    ],
+    "data_ingestion": [
+      "Server-side AQI station harvesting/normalization for HCMC coverage",
+      "Server-side scheduled charging-station dataset refresh and manual verification workflow",
+      "OSRM route and table queries for travel time, path generation, and charging-stop evaluation"
+    ],
+    "client_persistence": [
+      "LocalStorage as the primary and explicit MVP persistence layer for privacy-first local data retention"
+    ]
+  },
+  "software_resources": [
+    {
+      "software": "Visual Studio Code / Android Studio",
+      "purpose": "Development environment for website and Android app"
+    },
+    {
+      "software": "GitHub",
+      "purpose": "Version control and collaboration"
+    },
+    {
+      "software": "Web Browser (Chrome, Firefox, Edge)",
+      "purpose": "Testing the web application"
+    },
+    {
+      "software": "Trello",
+      "purpose": "Project management, task allocation, and progress tracking"
+    },
+    {
+      "software": "ChatGPT, Gemini, Copilot",
+      "purpose": "Documentation assistance and initial file/code infrastructure support"
+    },
+    {
+      "software": "JavaScript",
+      "purpose": "Backend language"
+    },
+    {
+      "software": "HTML + CSS",
+      "purpose": "Frontend language"
+    },
+    {
+      "software": "Java",
+      "purpose": "Android WebView host-shell implementation language for the wrapper app; main route logic stays in the web/backend stack"
+    },
+    {
+      "software": "JSON + LocalStorage",
+      "purpose": "Privacy-first local persistence for trip history, recent destinations, UI preferences, last map view, and lightweight cached summaries"
+    },
+    {
+      "software": "OpenStreetMap",
+      "purpose": "Open geographic database providing map data and points of interest"
+    },
+    {
+      "software": "Overpass API",
+      "purpose": "Query OpenStreetMap data for charging stations and other map features"
+    },
+    {
+      "software": "NodeJS",
+      "purpose": "Runtime environment used to run the backend server"
+    },
+    {
+      "software": "ExpressJS",
+      "purpose": "Create REST endpoints for pollution, weather, and location data"
+    },
+    {
+      "software": "Fetch",
+      "purpose": "HTTP request interface used by the web client and backend to communicate with the project API and third-party services"
+    },
+    {
+      "software": "Leaflet",
+      "purpose": "Render interactive maps and overlays"
+    },
+    {
+      "software": "OSRM",
+      "purpose": "Routing API that calculates driving routes using OpenStreetMap road networks"
+    },
+    {
+      "software": "IQAir + Nominatim",
+      "purpose": "Retrieve AQI data and match station locations to coordinates"
+    },
+    {
+      "software": "Open-Meteo",
+      "purpose": "Retrieve weather forecast data"
+    },
+    {
+      "software": "WebView",
+      "purpose": "Android wrapper/shell used to package the web application for Android delivery"
+    },
+    {
+      "software": "Render",
+      "purpose": "Online deployment of web application"
+    }
+  ],
+  "assumptions": [
+    "Users can provide reasonably accurate origin, destination, battery percentage, and vehicle model input.",
+    "Vehicle model travel-range information is available in a usable form.",
+    "External routing, geocoding, map, and AQI services remain sufficiently available during development and testing.",
+    "Charging-station and battery-swap data for the pilot area can be curated and maintained.",
+    "Available AQI data is suitable for area-based route comparison even if it is not street-level precise.",
+    "Users will access the system through a supported modern browser or Android device with sufficient connectivity.",
+    "Stakeholders will provide timely clarification and feedback during development.",
+    "Server-side station harvesting or equivalent station-level AQI acquisition remains viable for the pilot area.",
+    "Public-source and third-party service limits can be respected through backend mediation, caching, and conservative refresh intervals."
+  ],
+  "constraints": [
+    "Capstone time limits require a focused MVP rather than a fully featured navigation product.",
+    "MVP is limited to a pilot area in Ho Chi Minh City and mainly targets electric motorbikes/scooters.",
+    "Project relies on existing routing, map, geocoding, and AQI services instead of custom infrastructure.",
+    "Charging-station, battery-swap, and AQI data may be incomplete, outdated, or uneven in quality.",
+    "Battery-feasibility estimation is simplified and not based on direct vehicle hardware integration.",
+    "Only Android and web are supported in the MVP; iOS is outside scope.",
+    "Privacy-first local storage reduces cross-device sync, cloud backup, and server-side analytics.",
+    "Advanced features may be limited by budget, tools, infrastructure, and team knowledge.",
+    "Some requirements may evolve as feasibility and stakeholder feedback change.",
+    "Weak internet connectivity or third-party service issues may affect route generation and data loading.",
+    "AQI confidence varies with station density; some cells or routes may need degraded-confidence presentation.",
+    "Third-party terms, rate limits, and uptime require backend caching and careful request scheduling.",
+    "Charging-station compatibility and verification data may need manual curation because public POI datasets can be incomplete."
+  ],
+  "deployment_model": {
+    "web": "Deploy the web client and API server as a web application stack",
+    "android": "Wrap the web client inside an Android WebView shell; keep route/AQI logic in shared web/backend components",
+    "data_storage": "Keep personal trip data, recent destinations, map state, UI preferences, and lightweight cached route/AQI summaries in browser/app LocalStorage; keep server caches ephemeral and non-user-specific by default.",
+    "module_boundaries": {
+      "client_local_only": [
+        "trip history",
+        "recent destinations",
+        "route preference selection",
+        "last viewed map state",
+        "lightweight cached route summaries",
+        "lightweight cached AQI summaries"
+      ],
+      "server_only": [
+        "third-party API keys",
+        "AQI harvesting jobs",
+        "route scoring pipeline",
+        "charging candidate ranking",
+        "shared non-personal caches"
+      ]
+    }
+  },
+  "references": [
+    {
+      "id": 1,
+      "citation": "Nhan Dan Online, 'Ho Chi Minh City moves to control vehicle emissions under phased roadmap,' Feb. 20, 2024.",
+      "url": "https://en.nhandan.vn/ho-chi-minh-city-moves-to-control-vehicle-emissions-under-phased-roadmap-post155714.html"
+    },
+    {
+      "id": 2,
+      "citation": "Viet Nam News, 'HCM City to roll out low-emission zones from 2026,' Jul. 12, 2024.",
+      "url": "https://vietnamnews.vn/society/1726804/hcm-city-to-roll-out-low-emission-zones-from-2026.html"
+    },
+    {
+      "id": 3,
+      "citation": "Leaflet – JavaScript Library for Interactive Maps.",
+      "url": "https://leafletjs.com/"
+    },
+    {
+      "id": 4,
+      "citation": "Open Source Routing Machine Documentation.",
+      "url": "http://project-osrm.org/"
+    },
+    {
+      "id": 5,
+      "citation": "OpenStreetMap.",
+      "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "id": 6,
+      "citation": "IQAir Air Quality API.",
+      "url": "https://www.iqair.com/vi/air-quality-monitors/api"
+    },
+    {
+      "id": 7,
+      "citation": "Open-Meteo Free Weather API.",
+      "url": "https://open-meteo.com/"
+    },
+    {
+      "id": 8,
+      "citation": "Overpass API.",
+      "url": "https://overpass-api.de/"
+    },
+    {
+      "id": 9,
+      "citation": "Nominatim Geocoding Service.",
+      "url": "https://nominatim.openstreetmap.org/"
+    },
+    {
+      "id": 10,
+      "citation": "Broadcom, 'Parallel Development.' CA Endevor Software Change Manager 18.1 Documentation.",
+      "url": "https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-endevor-software-change-manager/18-1/using/parallel-development.html"
+    }
+  ],
+  "architecture_modules": {
+    "web_client": {
+      "responsibilities": [
+        "Map rendering, overlays, route visualization, route selection, and user input capture",
+        "Client-side trip log, user preferences, recent destinations, selected route persistence, and lightweight cached summaries using LocalStorage",
+        "Display of AQI confidence, data freshness, and pollution-aware route disclaimers"
+      ],
+      "core_technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Leaflet",
+        "Fetch API",
+        "LocalStorage"
+      ]
+    },
+    "api_server": {
+      "responsibilities": [
+        "Proxy and cache third-party routing, geocoding, AQI, weather, and station data",
+        "Build AQI station snapshots and pollution grid tiles for the pilot area",
+        "Run route feasibility classification and charging-stop ranking",
+        "Enforce rate limiting, request validation, source normalization, and fallback logic"
+      ],
+      "core_technologies": [
+        "Node.js",
+        "ExpressJS",
+        "Server-side fetch/HTTP clients",
+        "In-memory cache or Redis-style cache if needed"
+      ]
+    },
+    "android_shell": {
+      "delivery_model": "Android WebView wrapper around the web app",
+      "native_responsibilities": [
+        "Location permission requests and handoff to the web layer",
+        "Host shell configuration, app icon, splash screen, and external intent handling",
+        "Optional bridge for offline cache, notifications, or future native enhancements"
+      ],
+      "non_goals": [
+        "No separate native route engine",
+        "No duplicate AQI or charging recommendation logic outside the shared web/backend flow"
+      ]
+    }
+  },
+  "aqi_data_strategy": {
+    "goal": "Produce a usable citywide AQI surface for the HCMC pilot area using station-oriented data rather than relying only on a single IP-based city/location AQI lookup.",
+    "primary_method": {
+      "name": "Server-side IQAir web station harvesting for HCMC",
+      "when_to_use": "Default MVP path when the accessible IQAir API flow does not provide the station-level coverage needed by the project.",
+      "pipeline": [
+        "Harvest station pages/listings visible on the HCMC IQAir web experience for the pilot area.",
+        "Normalize station names, coordinates, AQI, PM2.5, contributor type if available, and timestamps into the internal aqi_station schema.",
+        "Deduplicate stations by stable source key, normalized name, and coordinate tolerance.",
+        "Persist only the latest shared city/station snapshot in server cache for route planning and map overlays."
+      ],
+      "notes": [
+        "Run harvesting from the backend only; do not make browsers scrape upstream pages directly.",
+        "Use conservative refresh intervals and reuse the last good snapshot instead of repeatedly polling on every user action.",
+        "See the top-level aqi_harvesting_method section for the detailed discovery, normalization, deduplication, and scheduling workflow."
+      ]
+    },
+    "secondary_method": {
+      "name": "Official IQAir API (optional/conditional)",
+      "when_to_use": "Use only if the project gains a validated API access path that returns station-level or otherwise sufficiently granular air-quality data for the pilot area.",
+      "pipeline": [
+        "Map the API response into the same internal aqi_station schema used by the primary method.",
+        "Merge API-sourced stations with harvested stations only after source and timestamp normalization."
+      ]
+    },
+    "fallback_method": {
+      "name": "Reduced-confidence city or zone AQI fallback",
+      "when_to_use": "Use when station coverage is missing, stale beyond the allowed snapshot age, or too sparse for a trustworthy grid.",
+      "behavior": [
+        "Display AQI as a coarse city/zone overlay instead of a dense station-derived grid.",
+        "Mark the lower-pollution route as reduced-confidence and keep the caution banner visible."
+      ]
+    },
+    "refresh_policy": {
+      "station_snapshot_refresh_minutes": 30,
+      "grid_rebuild_minutes": 30,
+      "last_good_snapshot_max_age_minutes": 360
+    },
+    "coverage_rules": {
+      "minimum_station_count_for_full_grid": 5,
+      "minimum_station_count_for_medium_confidence_grid": 3,
+      "if_below_minimum": "fallback_to_city_or_zone_mode"
+    },
+    "confidence_levels": {
+      "high": "Recent snapshot with at least 5 usable stations affecting most pilot-area cells.",
+      "medium": "Recent snapshot with 3-4 usable stations or uneven coverage across the pilot area.",
+      "low": "Fallback city/zone mode or stale snapshot used only to avoid a blank map."
+    }
+  },
+  "aqi_grid_generation": {
+    "purpose": "Transform irregular AQI station points into a route-scorable pollution surface for the pilot area.",
+    "grid_definition": {
+      "default_cell_size_meters": 500,
+      "outer_area_cell_size_meters": 1000,
+      "cell_storage_unit": "pollution_cell objects keyed by bbox or tile id"
+    },
+    "interpolation_method": {
+      "name": "Inverse distance weighting (IDW)",
+      "k_nearest_stations": 4,
+      "distance_power": 2,
+      "minimum_distance_meters": 150,
+      "maximum_influence_radius_meters": 5000,
+      "behavior_when_station_count_is_low": [
+        "Use the nearest station if only one station affects the cell.",
+        "Mark cell confidence as low when fewer than 2 stations contribute within the influence radius."
+      ]
+    },
+    "route_sampling": {
+      "sample_interval_meters": 150,
+      "segment_weighting": "Distance-weighted; longer route segments contribute proportionally more to the route-level AQI metrics."
+    },
+    "output_metrics": [
+      "Estimated AQI per grid cell",
+      "Cell confidence score",
+      "Route average AQI",
+      "Route pollution cost multiplier"
+    ]
+  },
+  "route_generation_strategy": {
+    "goal": "Return three practical route choices: fastest practical route, a distinct viable alternative, and a lower-pollution route that remains usable.",
+    "candidate_generation": [
+      "Request baseline routes from OSRM with alternatives enabled.",
+      "Discard near-duplicate geometries using a route overlap or similarity threshold.",
+      "Ensure all candidates remain battery-feasible or clearly marked as charging-required.",
+      "If OSRM returns too few distinct alternatives, generate one additional candidate by avoiding the highest-AQI corridor segment through waypoint-seeded rerouting.",
+      "Re-rank candidates after pollution scoring and feasibility checks."
+    ],
+    "route_labels": {
+      "optimal_route": "Lowest travel time among feasible candidates after basic practicality checks.",
+      "alternative_route": "Second-best distinct feasible route for user comparison.",
+      "lower_pollution_route": "Feasible route with the lowest pollution-weighted cost that does not exceed the allowed practicality threshold."
+    },
+    "practicality_thresholds": {
+      "max_duration_increase_pct_for_lower_pollution": 15,
+      "max_distance_increase_pct_for_lower_pollution": 20,
+      "max_geometry_similarity_pct_between_displayed_routes": 85
+    },
+    "selection_notes": [
+      "The lower-pollution route must not override battery feasibility.",
+      "If no practical low-pollution detour exists, keep the label but explain that the best available route already overlaps the fastest option."
+    ]
+  },
+  "route_scoring_formula": {
+    "base_metric": "OSRM travel time in seconds",
+    "pollution_penalty_model": {
+      "normalized_pollution_penalty_formula": "max(0, (sampled_aqi - 50) / 100)",
+      "lambda": 0.25,
+      "segment_cost_formula": "segment_time_seconds * (1 + lambda * normalized_pollution_penalty)"
+    },
+    "route_level_metrics": {
+      "avg_aqi": "Distance-weighted average of sampled AQI values across the route geometry.",
+      "pollution_cost": "Sum of pollution-adjusted segment costs.",
+      "composite_score": "Used mainly for the lower-pollution route ranking; lower is better."
+    },
+    "selection_order": [
+      "Filter candidates for basic validity and feasibility.",
+      "Choose Optimal Route from the valid set using lowest travel time.",
+      "Choose Alternative Route from distinct feasible candidates not already selected.",
+      "Choose Lower-Pollution Route from candidates that stay within practicality thresholds and minimize pollution_cost."
+    ]
+  },
+  "battery_model": {
+    "goal": "Provide a simple but explicit EV feasibility model suitable for a capstone MVP without direct vehicle telematics.",
+    "core_formula": "effective_remaining_range_km = nominal_range_km * max(0, (battery_pct - reserve_pct)) / 100 * degradation_factor * weather_factor",
+    "default_parameters": {
+      "reserve_pct": 10,
+      "degradation_factor": 0.92,
+      "weather_factor_default": 1.0,
+      "near_limit_buffer_pct": 15
+    },
+    "classification_rules": [
+      {
+        "state": "directly_reachable",
+        "condition": "effective_remaining_range_km >= required_trip_distance_km * 1.15"
+      },
+      {
+        "state": "near_limit",
+        "condition": "effective_remaining_range_km >= required_trip_distance_km and effective_remaining_range_km < required_trip_distance_km * 1.15"
+      },
+      {
+        "state": "charging_required",
+        "condition": "effective_remaining_range_km < required_trip_distance_km"
+      }
+    ],
+    "weather_adjustment": {
+      "enabled_for_mvp": true,
+      "source": "Open-Meteo",
+      "method": "Apply a small multiplier based on temperature bands, rain, and strong wind instead of attempting detailed electrochemical modelling.",
+      "example_rules": [
+        {
+          "condition": "15C <= temperature <= 32C and wind_speed < 25 km/h",
+          "weather_factor": 1.0
+        },
+        {
+          "condition": "temperature < 15C or temperature > 32C",
+          "weather_factor": 0.95
+        },
+        {
+          "condition": "heavy_rain_or_wind_speed >= 25 km/h",
+          "weather_factor": 0.9
+        }
+      ]
+    },
+    "post_stop_assumptions": {
+      "charge_stop_target_pct": 80,
+      "swap_stop_target_pct": 100,
+      "after_stop_behavior": "Recompute onward feasibility and route from the selected stop to the destination."
+    },
+    "vehicle_dataset_policy": {
+      "mvp_population": "Curate a small verified list of supported electric motorbike/scooter models for the pilot.",
+      "required_fields": [
+        "brand",
+        "model",
+        "nominal_range_km",
+        "reserve_pct",
+        "compatible_station_types"
+      ]
+    }
+  },
+  "charging_candidate_scoring": {
+    "goal": "Recommend a reachable charging or battery-swap stop that still supports forward progress toward the destination.",
+    "station_dataset_strategy": {
+      "sources": [
+        "Overpass/OpenStreetMap points of interest",
+        "Manual verification and cleanup for pilot-area reliability",
+        "Provider or public reference pages when available"
+      ],
+      "refresh_cadence": "Scheduled refresh plus manual review before major demos",
+      "required_station_fields": [
+        "coordinates",
+        "station type",
+        "provider/network",
+        "compatibility tags",
+        "last_verified",
+        "source_confidence"
+      ]
+    },
+    "candidate_filters": [
+      "Station is compatible with the selected vehicle model and preferred stop type.",
+      "Origin-to-station travel distance is within the current effective remaining range after reserve.",
+      "Station lies within the forward travel corridor.",
+      "Station has valid coordinates and is not flagged as closed or duplicate."
+    ],
+    "forward_corridor_definition": {
+      "base_shape": "Buffer around the baseline optimal route polyline or origin-destination travel corridor.",
+      "default_buffer_meters": 2000,
+      "expanded_buffer_meters": 3500,
+      "expansion_rule": "Widen once if no reachable station is found in the default corridor."
+    },
+    "ranking_formula": {
+      "score_formula": "0.4 * forward_progress_score + 0.3 * detour_efficiency_score + 0.2 * station_confidence_score + 0.1 * post_stop_viability_score",
+      "component_definitions": {
+        "forward_progress_score": "Higher when the stop moves the user meaningfully toward the destination instead of sideways or backward.",
+        "detour_efficiency_score": "Higher when the total added travel time remains low.",
+        "station_confidence_score": "Higher for manually verified or recently refreshed stations.",
+        "post_stop_viability_score": "Higher when the onward leg after charging is clearly feasible."
+      }
+    },
+    "computation_strategy": [
+      "Use OSRM Table calls to estimate travel time to all candidate stations in bulk.",
+      "Route only the best-ranked short list in full detail for the final recommendation card."
+    ],
+    "no_candidate_behavior": [
+      "Expand the corridor once.",
+      "If no candidate remains, return trip_not_feasible_with_current_battery_and_station_data.",
+      "Explain whether the failure is caused by battery range, missing compatible stations, or data-confidence limits."
+    ]
+  },
+  "data_models": {
+    "vehicle_model": {
+      "description": "Supported EV configuration used for range estimation and station compatibility filtering.",
+      "storage": "Static JSON or database seed file on the server; optionally cached client-side for selectors.",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "brand",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "model",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "nominal_range_km",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "reserve_pct",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "degradation_factor_default",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "compatible_station_types",
+          "type": "string[]",
+          "required": true
+        }
+      ],
+      "example": {
+        "id": "vinfast-evo200",
+        "brand": "VinFast",
+        "model": "Evo 200",
+        "nominal_range_km": 203,
+        "reserve_pct": 10,
+        "degradation_factor_default": 0.92,
+        "compatible_station_types": [
+          "charge"
+        ]
+      }
+    },
+    "aqi_station": {
+      "description": "Normalized AQI observation from a harvested or API-sourced station.",
+      "storage": "Server cache; latest snapshot only by default.",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "lat",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "lon",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "aqi_us",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "pm25_ugm3",
+          "type": "number|null",
+          "required": false
+        },
+        {
+          "name": "updated_at",
+          "type": "string(datetime)",
+          "required": true
+        },
+        {
+          "name": "source_type",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "confidence",
+          "type": "string(enum: high|medium|low)",
+          "required": true
+        }
+      ],
+      "example": {
+        "id": "iqair-station-abc123",
+        "name": "District 1 Contributor",
+        "lat": 10.776,
+        "lon": 106.7,
+        "aqi_us": 74,
+        "pm25_ugm3": 21.4,
+        "updated_at": "2026-03-29T09:00:00Z",
+        "source_type": "iqair_web",
+        "confidence": "medium"
+      }
+    },
+    "pollution_cell": {
+      "description": "Grid cell used to visualize area AQI and score route segments.",
+      "storage": "Server-generated cache; client may keep only the last successful viewport/grid summary in LocalStorage for faster redraws during the current usage pattern.",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "bbox",
+          "type": "number[4]",
+          "required": true
+        },
+        {
+          "name": "aqi_estimate",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "confidence",
+          "type": "string(enum: high|medium|low)",
+          "required": true
+        },
+        {
+          "name": "station_count",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "updated_at",
+          "type": "string(datetime)",
+          "required": true
+        }
+      ]
+    },
+    "charging_station": {
+      "description": "Charging or battery-swap point considered for recommendations.",
+      "storage": "Server-side curated dataset; lightweight client cache allowed.",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "lat",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "lon",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "station_type",
+          "type": "string(enum: charge|swap)",
+          "required": true
+        },
+        {
+          "name": "provider",
+          "type": "string|null",
+          "required": false
+        },
+        {
+          "name": "compatibility_tags",
+          "type": "string[]",
+          "required": true
+        },
+        {
+          "name": "power_kw",
+          "type": "number|null",
+          "required": false
+        },
+        {
+          "name": "last_verified",
+          "type": "string(date)",
+          "required": true
+        },
+        {
+          "name": "source_confidence",
+          "type": "number(0-1)",
+          "required": true
+        }
+      ]
+    },
+    "route_option": {
+      "description": "User-selectable trip plan output returned by the route planner.",
+      "storage": "Computed response; optionally cached client-side in LocalStorage with a short TTL for repeat views.",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "label",
+          "type": "string(enum: optimal|alternative|lower_pollution)",
+          "required": true
+        },
+        {
+          "name": "distance_m",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "duration_s",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "geometry_polyline",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "avg_aqi",
+          "type": "number|null",
+          "required": false
+        },
+        {
+          "name": "pollution_cost",
+          "type": "number|null",
+          "required": false
+        },
+        {
+          "name": "feasibility_state",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "recommended_stop_id",
+          "type": "string|null",
+          "required": false
+        }
+      ]
+    },
+    "trip_log_entry": {
+      "description": "Privacy-preserving local trip history record stored on device/browser.",
+      "storage": "LocalStorage in the MVP to preserve the privacy-first design and keep personal trip history on the device/browser.",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "created_at",
+          "type": "string(datetime)",
+          "required": true
+        },
+        {
+          "name": "origin",
+          "type": "object(lat,lon,label)",
+          "required": true
+        },
+        {
+          "name": "destination",
+          "type": "object(lat,lon,label)",
+          "required": true
+        },
+        {
+          "name": "vehicle_model_id",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "battery_pct_start",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "feasibility_state",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "selected_route_label",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "recommended_stop_id",
+          "type": "string|null",
+          "required": false
+        },
+        {
+          "name": "data_confidence",
+          "type": "object",
+          "required": false
+        }
+      ]
+    },
+    "client_storage_keys": {
+      "description": "Suggested MVP client-side persistence keys.",
+      "keys": [
+        "greenroute.tripLog",
+        "greenroute.recentDestinations",
+        "greenroute.lastMapView",
+        "greenroute.uiPreferences",
+        "greenroute.cachedVehicleModels",
+        "greenroute.cachedRouteSummaries",
+        "greenroute.cachedAqiSummary"
+      ]
+    }
+  },
+  "backend_api_contract": {
+    "design_principles": [
+      "All third-party calls go through the backend; the browser/WebView does not directly call IQAir, Overpass, or public Nominatim.",
+      "Shared responses should include freshness and confidence metadata so the frontend can explain degraded states.",
+      "User trip logs remain local by default and are not posted to the backend in the MVP."
+    ],
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/api/health",
+        "purpose": "Basic service and dependency status check."
+      },
+      {
+        "method": "GET",
+        "path": "/api/config/vehicle-models",
+        "purpose": "Return supported EV models and range parameters."
+      },
+      {
+        "method": "GET",
+        "path": "/api/geocode/search",
+        "query_params": [
+          "q",
+          "limit",
+          "bbox(optional)"
+        ],
+        "purpose": "Backend-proxied place search and geocoding."
+      },
+      {
+        "method": "POST",
+        "path": "/api/routes/plan",
+        "purpose": "Main trip-planning endpoint.",
+        "request_body": {
+          "origin": {
+            "lat": "number",
+            "lon": "number",
+            "label": "string"
+          },
+          "destination": {
+            "lat": "number",
+            "lon": "number",
+            "label": "string"
+          },
+          "vehicleModelId": "string",
+          "batteryPct": "number(0-100)",
+          "preferredStopType": "string(enum: any|charge|swap)",
+          "uiMode": "string(enum: web|android)"
+        },
+        "response_body_summary": [
+          "feasibility classification",
+          "route options",
+          "recommended charging/swap stop if needed",
+          "AQI summary, freshness, and confidence",
+          "fallback or degradation warnings"
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/api/aqi/grid",
+        "query_params": [
+          "bbox",
+          "zoom(optional)"
+        ],
+        "purpose": "Return pollution cells for the current map viewport plus source freshness/confidence."
+      },
+      {
+        "method": "GET",
+        "path": "/api/stations/charging",
+        "query_params": [
+          "bbox(optional)",
+          "type(optional)",
+          "vehicleModelId(optional)"
+        ],
+        "purpose": "Return charging/swap points suitable for map display and filters."
+      },
+      {
+        "method": "GET",
+        "path": "/api/meta/data-quality",
+        "purpose": "Return current source freshness, coverage, and fallback state for AQI and station data."
+      }
+    ],
+    "scheduled_jobs": [
+      {
+        "job": "aqi_harvest_and_snapshot_refresh",
+        "interval_minutes": 30,
+        "purpose": "Harvest and normalize HCMC AQI station data, refresh the shared station snapshot, and rebuild the AQI grid cache."
+      },
+      {
+        "job": "charging_station_refresh",
+        "interval_hours": 24,
+        "purpose": "Refresh charging/swap station dataset and flag records needing manual verification."
+      }
+    ]
+  },
+  "ui_states_and_flows": {
+    "core_components": [
+      "Map canvas",
+      "Locate-me button",
+      "Origin and destination search inputs",
+      "Vehicle selector and battery percentage input",
+      "Route cards or route summary panel",
+      "AQI legend and data confidence badge",
+      "Charging-stop recommendation panel",
+      "Trip-feasibility badge",
+      "Trip log/history view"
+    ],
+    "interaction_states": [
+      {
+        "id": "idle_map",
+        "description": "Initial state with map visible and no route selected."
+      },
+      {
+        "id": "locating_user",
+        "description": "User tapped locate-me; app requests browser or Android location permission."
+      },
+      {
+        "id": "location_permission_denied",
+        "description": "Permission denied; app keeps map usable and prompts manual origin input."
+      },
+      {
+        "id": "planning_route",
+        "description": "Route request in progress; loading state shown on the route panel."
+      },
+      {
+        "id": "routes_displayed",
+        "description": "Three route choices rendered; best default route highlighted."
+      },
+      {
+        "id": "route_selected",
+        "description": "User taps a route line or card; highlight updates and detail popup/card refreshes."
+      },
+      {
+        "id": "charging_required",
+        "description": "Trip is not directly reachable; recommendation panel shows the best stop and onward feasibility."
+      },
+      {
+        "id": "no_reachable_station",
+        "description": "No valid stop found after corridor expansion; app explains the limitation."
+      },
+      {
+        "id": "degraded_aqi_mode",
+        "description": "AQI overlay is shown with low confidence or fallback city/zone data."
+      },
+      {
+        "id": "service_error",
+        "description": "External-service or backend failure; app keeps manual navigation/search available where possible."
+      }
+    ],
+    "required_scaffold_behaviors": [
+      "Locate button centers the map on user position when permission is granted.",
+      "Current location marker is updated rather than duplicated on repeated location requests.",
+      "Route polylines are clickable; clicking a route highlights it and resets the others.",
+      "The default best route is highlighted when route results first appear.",
+      "Route popups/cards show route label, duration, and AQI-related summary."
+    ],
+    "user_flows": [
+      {
+        "id": "plan_direct_trip",
+        "steps": [
+          "User enters origin, destination, battery percentage, and vehicle model.",
+          "Backend returns feasibility and route options.",
+          "Frontend highlights the default optimal route and shows AQI confidence/freshness."
+        ]
+      },
+      {
+        "id": "plan_trip_with_stop",
+        "steps": [
+          "Trip is classified as charging_required.",
+          "Frontend shows recommended charging/swap stop and the reason it was chosen.",
+          "User can inspect onward route from stop to destination."
+        ]
+      },
+      {
+        "id": "review_lower_pollution_route",
+        "steps": [
+          "User compares lower-pollution route against optimal and alternative routes.",
+          "UI shows estimated AQI reduction and added time/distance.",
+          "Caution text remains visible to avoid overstating air-quality precision."
+        ]
+      }
+    ]
+  },
+  "cache_refresh_and_fallbacks": {
+    "backend_only_access_rules": [
+      "Do not call IQAir, Overpass, or public Nominatim directly from the browser/WebView.",
+      "Cache shared third-party data on the server and serve normalized responses to clients."
+    ],
+    "cache_policies": [
+      {
+        "cache_key": "aqi_station_snapshot",
+        "ttl_minutes": 30,
+        "fallback": "reuse_last_good_snapshot_up_to_360_minutes"
+      },
+      {
+        "cache_key": "aqi_grid_by_viewport",
+        "ttl_minutes": 30,
+        "fallback": "rebuild_from_last_station_snapshot"
+      },
+      {
+        "cache_key": "charging_station_dataset",
+        "ttl_hours": 24,
+        "fallback": "use_last_verified_dataset"
+      },
+      {
+        "cache_key": "geocode_query",
+        "ttl_days": 7,
+        "fallback": "return_cached_results_if_available"
+      },
+      {
+        "cache_key": "route_plan_request",
+        "ttl_minutes": 5,
+        "fallback": "recompute_live_if_cache_miss"
+      }
+    ],
+    "client_cache_policies": [
+      "Use LocalStorage as the client-side persistence layer in the MVP.",
+      "Store trip log locally by default in LocalStorage.",
+      "Store last map view, recent destinations, and selected preferences locally in LocalStorage.",
+      "Allow only lightweight cached AQI summaries and route summaries in LocalStorage; do not introduce cloud sync or server-side user trip storage in the MVP."
+    ],
+    "fallback_behaviors": [
+      {
+        "dependency": "AQI station source unavailable",
+        "behavior": "Use last good station snapshot if fresh enough; otherwise switch to reduced-confidence city/zone AQI mode."
+      },
+      {
+        "dependency": "OSRM unavailable",
+        "behavior": "Show route-planning failure state; keep manual map browsing and destination search available."
+      },
+      {
+        "dependency": "Geolocation denied",
+        "behavior": "Preserve full route planning but require manual origin selection."
+      },
+      {
+        "dependency": "Charging station data sparse or stale",
+        "behavior": "Display data confidence warning and avoid overconfident recommendation language."
+      }
+    ]
+  },
+  "aqi_disclaimer_policy": {
+    "purpose": "Prevent the UI from overstating AQI precision or implying safe-air guarantees.",
+    "required_ui_copy": [
+      "Lower-Pollution Route means lower estimated pollution exposure based on available data.",
+      "AQI data may come from unevenly distributed contributors and does not guarantee clean or safe air."
+    ],
+    "display_requirements": [
+      "Show AQI last-updated time wherever AQI influences route guidance.",
+      "Show an AQI confidence badge on the map overlay and route comparison panel.",
+      "Grey or hatch low-confidence cells when station coverage is weak.",
+      "Show degraded-data messaging when city/zone fallback mode is active."
+    ]
+  },
+  "test_benchmarks": {
+    "scenario_pack": {
+      "origin_destination_pairs": 20,
+      "battery_bands": [
+        "high (60-100%)",
+        "medium (30-59%)",
+        "low (10-29%)"
+      ],
+      "vehicle_models": 3,
+      "required_case_types": [
+        "directly reachable trips",
+        "near-limit trips",
+        "charging-required trips",
+        "pollution-detour comparisons",
+        "no-valid-station edge cases"
+      ]
+    },
+    "acceptance_thresholds": {
+      "classification_accuracy_pct": 90,
+      "task_completion_without_help_pct": 80,
+      "aqi_snapshot_freshness_target_minutes": 60,
+      "no_unresolved_severity_1_bugs": true
+    },
+    "validation_checks": [
+      "Each benchmark route is evaluated for correctness of feasibility label.",
+      "Each charging-required benchmark checks that the recommended stop is reachable and inside the forward corridor.",
+      "Each lower-pollution benchmark checks added duration against the configured threshold.",
+      "Each degraded-data benchmark checks that warnings and confidence badges are shown."
+    ]
+  },
+  "feature_flags": {
+    "USE_MOCK_ROUTES": "Allows switching between hard-coded demo routes and OSRM-backed routes.",
+    "USE_MOCK_AQI": "Allows switching between random/mock pollution grids and real AQI station-driven grids.",
+    "USE_MOCK_STATIONS": "Allows switching between sample station data and curated charging/swap dataset.",
+    "ENABLE_WEATHER_FACTOR": "Toggles weather adjustment in the battery feasibility model.",
+    "ENABLE_ANDROID_BRIDGE": "Toggles Android-specific WebView integrations such as permission or intent bridge helpers."
+  },
+  "implementation_phases": [
+    {
+      "phase": 1,
+      "title": "Stabilize the scaffolded map demo",
+      "deliverables": [
+        "Clean Leaflet map shell with route highlighting, locate button, and route summary popups",
+        "Refactored code structure that separates map view, route rendering, and pollution overlay modules"
+      ],
+      "exit_criteria": [
+        "Current HTML demo behaviors are reproduced in a maintainable structure",
+        "Feature flags can swap mock and live data sources"
+      ]
+    },
+    {
+      "phase": 2,
+      "title": "Wire up real location search and OSRM routing",
+      "deliverables": [
+        "Backend geocoding endpoint",
+        "Backend route-planning endpoint using OSRM",
+        "Frontend route cards for optimal and alternative candidates"
+      ],
+      "exit_criteria": [
+        "User can plan live routes inside the pilot area from manual input and current location"
+      ]
+    },
+    {
+      "phase": 3,
+      "title": "Implement EV feasibility and vehicle model support",
+      "deliverables": [
+        "Vehicle model dataset",
+        "Battery feasibility engine",
+        "User-facing feasibility states and explanations"
+      ],
+      "exit_criteria": [
+        "Directly reachable, near-limit, and charging-required states are visible and testable"
+      ]
+    },
+    {
+      "phase": 4,
+      "title": "Add curated charging and battery-swap recommendation",
+      "deliverables": [
+        "Curated station dataset",
+        "Forward-corridor candidate filtering",
+        "Best-stop recommendation panel"
+      ],
+      "exit_criteria": [
+        "Charging-required trips return at least one ranked stop when data coverage allows"
+      ]
+    },
+    {
+      "phase": 5,
+      "title": "Add AQI ingestion, grid generation, and lower-pollution scoring",
+      "deliverables": [
+        "Station snapshot refresh job",
+        "Grid generation pipeline",
+        "Lower-pollution route scoring and map overlay"
+      ],
+      "exit_criteria": [
+        "Map shows AQI confidence/freshness and route cards compare pollution-aware choices"
+      ]
+    },
+    {
+      "phase": 6,
+      "title": "Add local trip log, degraded-state handling, and polish",
+      "deliverables": [
+        "Local trip history",
+        "Fallback UI states",
+        "Error handling and source-confidence indicators"
+      ],
+      "exit_criteria": [
+        "Key flows remain usable when geolocation or AQI data is unavailable"
+      ]
+    },
+    {
+      "phase": 7,
+      "title": "Package Android WebView shell and run benchmark tests",
+      "deliverables": [
+        "Android wrapper with permissions flow",
+        "Benchmark scenario test pack",
+        "Demo-ready deployment on Render or equivalent"
+      ],
+      "exit_criteria": [
+        "Web and Android demo paths both pass benchmark checks and final presentation rehearsal"
+      ]
+    }
+  ],
+  "privacy_first_storage_policy": {
+    "principle": "Personal trip data should remain on the user's device/browser in the MVP and should not be centrally stored by default.",
+    "client_storage_layer": "LocalStorage",
+    "store_locally": [
+      "trip history/log",
+      "recent destinations",
+      "vehicle model preference",
+      "selected route preference",
+      "last map view",
+      "lightweight cached route summaries",
+      "lightweight cached AQI summaries"
+    ],
+    "do_not_store_server_side_by_default": [
+      "user trip history",
+      "user identity profiles",
+      "cross-device sync state",
+      "behavior analytics tied to a user"
+    ],
+    "allowed_server_side_shared_caches": [
+      "AQI station snapshots",
+      "AQI grid cache",
+      "charging-station dataset cache",
+      "geocoding cache",
+      "route response cache without personal account linkage"
+    ],
+    "rationale": [
+      "Preserves the privacy-first wording from the project plan.",
+      "Avoids introducing account systems, cloud sync, or central trip-history storage into the MVP.",
+      "Keeps the Android WebView wrapper and web app behavior consistent."
+    ]
+  },
+  "aqi_harvesting_method": {
+    "purpose": "Define the concrete backend-only method used to collect enough AQI station observations for HCMC route scoring and overlays when a single location/IP-level AQI response is insufficient.",
+    "scope": "Pilot-area HCMC station coverage for route scoring, AQI overlays, and lower-pollution route comparison.",
+    "input_sources": [
+      "IQAir HCMC web city/listing pages and linked station pages visible to the public web experience",
+      "Optional official IQAir API responses when a validated station-capable access path is available",
+      "Nominatim only as a low-frequency backend helper when coordinates or place normalization are missing and cannot be derived directly from source data"
+    ],
+    "workflow": [
+      {
+        "step": 1,
+        "name": "Discover station records",
+        "details": [
+          "Fetch the HCMC IQAir city/listing page from the backend.",
+          "Extract station links or embedded station records for contributors/stations shown for the pilot area.",
+          "Keep only stations relevant to Ho Chi Minh City and the configured pilot boundary."
+        ]
+      },
+      {
+        "step": 2,
+        "name": "Collect station details",
+        "details": [
+          "For each discovered station, request the associated station page or structured payload from the backend.",
+          "Extract normalized fields such as station name, AQI, PM2.5 if present, timestamp, and latitude/longitude when available."
+        ]
+      },
+      {
+        "step": 3,
+        "name": "Normalize into internal schema",
+        "details": [
+          "Map each source record into the internal aqi_station schema.",
+          "Standardize station names, timestamps, units, and source_type values such as iqair_web or iqair_api."
+        ]
+      },
+      {
+        "step": 4,
+        "name": "Resolve missing or inconsistent coordinates",
+        "details": [
+          "Prefer coordinates published by the source.",
+          "If coordinates are missing but a station/place label exists, perform a low-frequency backend geocoding lookup.",
+          "Mark geocoded-only points with lower confidence than directly sourced coordinates."
+        ]
+      },
+      {
+        "step": 5,
+        "name": "Deduplicate and validate",
+        "details": [
+          "Deduplicate by stable source key when present, otherwise by normalized name plus coordinate tolerance.",
+          "Discard clearly invalid observations such as missing AQI, impossible coordinates, or timestamps outside the freshness window."
+        ]
+      },
+      {
+        "step": 6,
+        "name": "Build shared snapshot",
+        "details": [
+          "Store only the latest shared HCMC station snapshot in server cache.",
+          "Attach snapshot freshness, station count, and confidence metadata.",
+          "Do not mix personal user data into the AQI snapshot."
+        ]
+      },
+      {
+        "step": 7,
+        "name": "Feed map/grid generation",
+        "details": [
+          "Pass the normalized snapshot to the AQI grid generator.",
+          "Rebuild the route-scoring surface used by the lower-pollution route calculation."
+        ]
+      }
+    ],
+    "scheduler": {
+      "refresh_interval_minutes": 30,
+      "max_snapshot_age_minutes": 360,
+      "recommended_backend_execution": "scheduled background job on the API server or deployment platform",
+      "request_pattern": "backend only; conservative batch refresh rather than per-user live scraping"
+    },
+    "outputs": [
+      "normalized aqi_station records",
+      "snapshot freshness metadata",
+      "coverage/confidence metrics",
+      "AQI grid input for route scoring"
+    ],
+    "fallbacks": [
+      "If harvesting fails, reuse the last good station snapshot if still within the max age.",
+      "If coverage is too sparse, degrade to city/zone AQI mode and mark results reduced-confidence."
+    ],
+    "privacy_notes": [
+      "AQI harvesting is a shared backend data-ingestion task and should not include user identifiers or trip history.",
+      "The method supports the privacy-first design because personal route choices remain in LocalStorage on the client."
+    ]
+  }
+}

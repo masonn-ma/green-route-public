@@ -1,0 +1,37 @@
+{
+  "policy_id": "station-compatibility-v1",
+  "status": "active",
+  "rules_locked": true,
+  "description": "Defines fixed station compatibility behavior for routing and charging-stop recommendations.",
+  "station_types": {
+    "battery_swap": {
+      "dataset_path": "/api/datasets/charging/battery_swap"
+    },
+    "car_charging": {
+      "dataset_path": "/api/datasets/charging/car"
+    },
+    "bike_charging": {
+      "dataset_path": "/api/datasets/charging/bike"
+    }
+  },
+  "compatibility_rules": {
+    "vehicle_models_are_partitioned_by_type": true,
+    "vehicle_models_overlap_between_types": false,
+    "cross_type_station_usage_allowed": false,
+    "notes": [
+      "A model can only use stations of its assigned station type.",
+      "Models across different types are mutually exclusive."
+    ]
+  },
+  "routing_behavior_override": {
+    "mode": "vehicle_class_selects_station_dataset",
+    "enabled": false,
+    "selected_station_type": null,
+    "selected_dataset_path": null,
+    "reason": "Routing now derives the station dataset from vehicleClass."
+  },
+  "future_extension": {
+    "planned_model_to_station_type_map_file": "bin/oldData/model_station_type_map.json",
+    "description": "When implemented, this file will map each vehicle model id to exactly one station type."
+  }
+}

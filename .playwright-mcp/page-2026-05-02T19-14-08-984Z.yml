@@ -1,0 +1,22 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "Leaflet" [ref=e4] [cursor=pointer]:
+      - /url: https://leafletjs.com
+      - img [ref=e5]
+      - text: Leaflet
+    - text: "| © OpenStreetMap contributors © CARTO"
+  - generic [ref=e10]:
+    - button "🗺️ Map" [ref=e11] [cursor=pointer]:
+      - generic [ref=e12]: 🗺️
+      - generic [ref=e13]: Map
+    - button "🌥️ Air Quality" [ref=e14] [cursor=pointer]:
+      - generic [ref=e15]: 🌥️
+      - generic [ref=e16]: Air Quality
+  - generic [ref=e18]:
+    - button "☰" [ref=e20] [cursor=pointer]
+    - generic [ref=e21]:
+      - generic [ref=e23]:
+        - img [ref=e25]
+        - textbox "Search" [ref=e28]
+      - text: ▾
+  - button "📍" [ref=e29] [cursor=pointer]

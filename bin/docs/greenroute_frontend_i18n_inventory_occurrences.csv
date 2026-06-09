@@ -1,0 +1,388 @@
+﻿Source file,Line,Extraction kind,Extracted text,Context snippet
+public/pages/index-desktop.html,5,html_text,GreenRoute,<title>GreenRoute</title>
+public/pages/index-desktop.html,7,content,"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no","<meta name=""viewport"" content=""width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"">"
+public/pages/index-desktop.html,10,content,GreenRoute is a pollution-aware route planner for Ho Chi Minh City with map overlays and EV-friendly trip planning.,"content=""GreenRoute is a pollution-aware route planner for Ho Chi Minh City with map overlays and EV-friendly trip planning."">"
+public/pages/index-desktop.html,11,content,GreenRoute,"<meta name=""application-name"" content=""GreenRoute"">"
+public/pages/index-desktop.html,16,content,GreenRoute,"<meta name=""apple-mobile-web-app-title"" content=""GreenRoute"">"
+public/pages/index-desktop.html,20,content,GreenRoute,"<meta property=""og:site_name"" content=""GreenRoute"">"
+public/pages/index-desktop.html,21,content,GreenRoute,"<meta property=""og:title"" content=""GreenRoute"">"
+public/pages/index-desktop.html,23,content,Pollution-aware route planning with AQI insights and EV-friendly travel tools.,"content=""Pollution-aware route planning with AQI insights and EV-friendly travel tools."">"
+public/pages/index-desktop.html,26,content,GreenRoute,"<meta name=""twitter:title"" content=""GreenRoute"">"
+public/pages/index-desktop.html,28,content,Pollution-aware route planning with AQI insights and EV-friendly travel tools.,"content=""Pollution-aware route planning with AQI insights and EV-friendly travel tools."">"
+public/pages/index-desktop.html,53,html_text,AQI,<span>AQI<sup>+</sup> US legend</span>
+public/pages/index-desktop.html,53,html_text,US legend,<span>AQI<sup>+</sup> US legend</span>
+public/pages/index-desktop.html,54,aria-label,Minimize,"<button class=""legend-minimize-btn"" aria-label=""Minimize"">−</button>"
+public/pages/index-desktop.html,56,html_text,0–50 Good,"<div class=""legend-item""><span class=""legend-color"" style=""background: #9cd84e""></span>0–50 Good</div>"
+public/pages/index-desktop.html,57,html_text,51–100 Moderate,"<div class=""legend-item""><span class=""legend-color"" style=""background: #facf39""></span>51–100 Moderate</div>"
+public/pages/index-desktop.html,64,html_text,301+ Hazardous,"<div class=""legend-item""><span class=""legend-color"" style=""background: #a06a7b""></span>301+ Hazardous</div>"
+public/pages/index-desktop.html,70,html_text,Map,"<span class=""switch-label"">Map</span>"
+public/pages/index-desktop.html,74,html_text,Air Quality,"<span class=""switch-label"">Air Quality</span>"
+public/pages/index-desktop.html,87,html_text,☰ Menu,"<div id=""closeBtn"" class=""menu-item"">☰ Menu</div>"
+public/pages/index-desktop.html,88,html_text,🚗 Vehicle,"<div id=""vehicleBtn"" class=""menu-item"">🚗 Vehicle</div>"
+public/pages/index-desktop.html,89,html_text,📜 History,"<div id=""historyBtn"" class=""menu-item"">📜 History</div>"
+public/pages/index-desktop.html,90,html_text,🧭 Direction,"<div id=""directionBtn"" class=""menu-item"">🧭 Direction</div>"
+public/pages/index-desktop.html,104,placeholder,Search,"<input type=""text"" placeholder=""Search"" class=""search-bar"" id=""searchInput"" name=""q"">"
+public/pages/index-desktop.html,118,html_text,Previous Vehicles,"<h2 class=""vehicle-title"">Previous Vehicles</h2>"
+public/pages/index-desktop.html,122,html_text,Choose,"<button id=""chooseBtn"">Choose</button>"
+public/pages/index-desktop.html,123,html_text,Add,"<button id=""addBtn"">Add</button>"
+public/pages/index-desktop.html,128,html_text,Add Vehicle,"<h2 class=""vehicle-title"">Add Vehicle</h2>"
+public/pages/index-desktop.html,131,html_text,Brand,<label>Brand</label>
+public/pages/index-desktop.html,134,html_text,Select brand,"<option value="""" disabled selected hidden>Select brand</option>"
+public/pages/index-desktop.html,135,html_text,Tesla,<option>Tesla</option>
+public/pages/index-desktop.html,136,html_text,VinFast,<option>VinFast</option>
+public/pages/index-desktop.html,140,html_text,Vehicle Category,<label>Vehicle Category</label>
+public/pages/index-desktop.html,142,html_text,Battery-swap bike,"<option value=""battery_swap_bike"">Battery-swap bike</option>"
+public/pages/index-desktop.html,143,html_text,Charging bike,"<option value=""charging_bike"">Charging bike</option>"
+public/pages/index-desktop.html,144,html_text,Charging car,"<option value=""charging_car"">Charging car</option>"
+public/pages/index-desktop.html,147,html_text,Battery Percentage (%),<label>Battery Percentage (%)</label>
+public/pages/index-desktop.html,148,placeholder,0-100,"<input id=""batteryInput"" type=""number"" placeholder=""0-100"" class=""getEVInfo"" min=""0"" max=""100"">"
+public/pages/index-desktop.html,150,html_text,Driving Range (km),<label>Driving Range (km)</label>
+public/pages/index-desktop.html,151,placeholder,Enter range,"<input id=""rangeInput"" type=""number"" placeholder=""Enter range"" class=""getEVInfo"" min=""0"">"
+public/pages/index-desktop.html,152,html_text,Model,"<label id=""vinfastModelGroup"" style=""display:none;"">Model</label>"
+public/pages/index-desktop.html,155,placeholder,Select or type VinFast model,"placeholder=""Select or type VinFast model"">"
+public/pages/index-desktop.html,168,html_text,Can the car battery take full advantage of 250kW charging?,<span>Can the car battery take full advantage of 250kW charging?</span>
+public/pages/index-desktop.html,172,html_text,Save,"<button id=""saveVehicle"">Save</button>"
+public/pages/index-desktop.html,173,html_text,Cancel,"<button id=""closeModal"">Cancel</button>"
+public/pages/index-desktop.html,188,html_text,No vehicle selected,"<div id=""vehicleNameDisplay"" class=""vehicle-name-display"">No vehicle selected</div>"
+public/pages/index-desktop.html,192,placeholder,Start,"<input id=""startInput"" placeholder=""Start"">"
+public/pages/index-desktop.html,201,placeholder,Destination,"<input id=""destInput"" placeholder=""Destination"">"
+public/pages/index-desktop.html,210,html_text,Current battery 🔋,<span>Current battery 🔋</span>
+public/pages/index-desktop.html,218,html_text,🗺️ Plan Route,"<button id=""planRouteBtn"" class=""direction-btn"" style=""margin-top: 16px;"">🗺️ Plan Route</button>"
+public/pages/index-desktop.html,228,html_text,Search & Route History,"<h2 class=""history-title"">Search & Route History</h2>"
+public/pages/index-desktop.html,241,aria-label,Close,"<button class=""detail-close"" aria-label=""Close"">✖</button>"
+public/pages/index-desktop.html,243,html_text,Bến Thành Market,"<div class=""detail-title"" id=""locationDetailTitle"">Bến Thành Market</div>"
+public/pages/index-desktop.html,246,html_text,Address,"<div class=""section-label"">Address</div>"
+public/pages/index-mobile.html,5,html_text,Pollution-Aware Routing Demo - Mobile,<title>Pollution-Aware Routing Demo - Mobile</title>
+public/pages/index-mobile.html,7,content,"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover","<meta name=""viewport"" content=""width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"">"
+public/pages/index-mobile.html,10,content,GreenRoute mobile view for pollution-aware route planning and AQI insights in Ho Chi Minh City.,"content=""GreenRoute mobile view for pollution-aware route planning and AQI insights in Ho Chi Minh City."">"
+public/pages/index-mobile.html,11,content,GreenRoute,"<meta name=""application-name"" content=""GreenRoute"">"
+public/pages/index-mobile.html,16,content,GreenRoute,"<meta name=""apple-mobile-web-app-title"" content=""GreenRoute"">"
+public/pages/index-mobile.html,20,content,GreenRoute,"<meta property=""og:site_name"" content=""GreenRoute"">"
+public/pages/index-mobile.html,21,content,GreenRoute Mobile,"<meta property=""og:title"" content=""GreenRoute Mobile"">"
+public/pages/index-mobile.html,23,content,Mobile pollution-aware route planning with AQI insights and route overlays.,"content=""Mobile pollution-aware route planning with AQI insights and route overlays."">"
+public/pages/index-mobile.html,26,content,GreenRoute Mobile,"<meta name=""twitter:title"" content=""GreenRoute Mobile"">"
+public/pages/index-mobile.html,28,content,Mobile pollution-aware route planning with AQI insights and route overlays.,"content=""Mobile pollution-aware route planning with AQI insights and route overlays."">"
+public/pages/index-mobile.html,53,html_text,AQI,<span>AQI<sup>+</sup> US legend</span>
+public/pages/index-mobile.html,53,html_text,US legend,<span>AQI<sup>+</sup> US legend</span>
+public/pages/index-mobile.html,54,aria-label,Minimize,"<button class=""legend-minimize-btn"" aria-label=""Minimize"">−</button>"
+public/pages/index-mobile.html,56,html_text,0–50 Good,"<div class=""legend-item""><span class=""legend-color"" style=""background: #2dc0a7""></span>0–50 Good</div>"
+public/pages/index-mobile.html,57,html_text,51–100 Moderate,"<div class=""legend-item""><span class=""legend-color"" style=""background: #f1c40f""></span>51–100 Moderate</div>"
+public/pages/index-mobile.html,64,html_text,301+ Hazardous,"<div class=""legend-item""><span class=""legend-color"" style=""background: #641e16""></span>301+ Hazardous</div>"
+public/pages/index-mobile.html,70,html_text,Map,"<span class=""switch-label"">Map</span>"
+public/pages/index-mobile.html,74,html_text,Air Quality,"<span class=""switch-label"">Air Quality</span>"
+public/pages/index-mobile.html,87,html_text,☰ Menu,"<div id=""closeBtn"" class=""menu-item"">☰ Menu</div>"
+public/pages/index-mobile.html,88,html_text,🚗 Vehicle,"<div id=""vehicleBtn"" class=""menu-item"">🚗 Vehicle</div>"
+public/pages/index-mobile.html,89,html_text,📜 History,"<div id=""historyBtn"" class=""menu-item"">📜 History</div>"
+public/pages/index-mobile.html,90,html_text,🧭 Direction,"<div id=""directionBtn"" class=""menu-item"">🧭 Direction</div>"
+public/pages/index-mobile.html,104,placeholder,Search,"<input type=""text"" placeholder=""Search"" class=""search-bar"" id=""searchInput"" name=""q"">"
+public/pages/index-mobile.html,118,html_text,Previous Vehicles,"<h2 class=""vehicle-title"">Previous Vehicles</h2>"
+public/pages/index-mobile.html,122,html_text,Choose,"<button id=""chooseBtn"">Choose</button>"
+public/pages/index-mobile.html,123,html_text,Add,"<button id=""addBtn"">Add</button>"
+public/pages/index-mobile.html,130,html_text,Add Vehicle,"<h2 class=""vehicle-title"">Add Vehicle</h2>"
+public/pages/index-mobile.html,133,html_text,Brand,<label>Brand</label>
+public/pages/index-mobile.html,136,html_text,Select brand,"<option value="""" disabled selected hidden>Select brand</option>"
+public/pages/index-mobile.html,137,html_text,Tesla,<option>Tesla</option>
+public/pages/index-mobile.html,138,html_text,VinFast,<option>VinFast</option>
+public/pages/index-mobile.html,142,html_text,Vehicle Category,<label>Vehicle Category</label>
+public/pages/index-mobile.html,144,html_text,Battery-swap bike,"<option value=""battery_swap_bike"">Battery-swap bike</option>"
+public/pages/index-mobile.html,145,html_text,Charging bike,"<option value=""charging_bike"">Charging bike</option>"
+public/pages/index-mobile.html,146,html_text,Charging car,"<option value=""charging_car"">Charging car</option>"
+public/pages/index-mobile.html,149,html_text,Battery Percentage (%),<label>Battery Percentage (%)</label>
+public/pages/index-mobile.html,150,placeholder,0-100,"<input id=""batteryInput"" type=""number"" placeholder=""0-100"" class=""getEVInfo"" min=""0"" max=""100"">"
+public/pages/index-mobile.html,152,html_text,Driving Range (km),<label>Driving Range (km)</label>
+public/pages/index-mobile.html,153,placeholder,Enter range,"<input id=""rangeInput"" type=""number"" placeholder=""Enter range"" class=""getEVInfo"" min=""0"">"
+public/pages/index-mobile.html,154,html_text,Model,"<label id=""vinfastModelGroup"" style=""display:none;"">Model</label>"
+public/pages/index-mobile.html,157,placeholder,Select or type VinFast model,"placeholder=""Select or type VinFast model"">"
+public/pages/index-mobile.html,170,html_text,Can the car battery take full advantage of 250kW charging?,<span>Can the car battery take full advantage of 250kW charging?</span>
+public/pages/index-mobile.html,174,html_text,Save,"<button id=""saveVehicle"">Save</button>"
+public/pages/index-mobile.html,175,html_text,Cancel,"<button id=""closeModal"">Cancel</button>"
+public/pages/index-mobile.html,182,title,Close panel,"<span id=""dMinimizeBtn"" class=""minimize-btn"" title=""Close panel"">−</span>"
+public/pages/index-mobile.html,192,html_text,No vehicle,"<div id=""vehicleNameDisplay"" class=""vehicle-name-display"">No vehicle</div>"
+public/pages/index-mobile.html,196,placeholder,Start,"<input id=""startInput"" placeholder=""Start"">"
+public/pages/index-mobile.html,205,placeholder,Destination,"<input id=""destInput"" placeholder=""Destination"">"
+public/pages/index-mobile.html,214,html_text,Battery 🔋,<span>Battery 🔋</span>
+public/pages/index-mobile.html,222,html_text,🗺️ Plan Route,"<button id=""planRouteBtn"" class=""direction-btn"" style=""margin-top: 16px;"">🗺️ Plan Route</button>"
+public/pages/index-mobile.html,233,html_text,Search & Route History,"<h2 class=""history-title"">Search & Route History</h2>"
+public/pages/index-mobile.html,246,aria-label,Close,"<button class=""detail-close"" aria-label=""Close"">✖</button>"
+public/pages/index-mobile.html,248,html_text,Bến Thành Market,"<div class=""detail-title"" id=""locationDetailTitle"">Bến Thành Market</div>"
+public/pages/index-mobile.html,251,html_text,Address,"<div class=""section-label"">Address</div>"
+public/pages/index-leaflet.html,6,content,"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no","<meta name=""viewport"" content=""width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"">"
+public/pages/index-leaflet.html,7,html_text,GreenRoute HCMC - Route Planner,<title>GreenRoute HCMC - Route Planner</title>
+public/pages/index-leaflet.html,10,content,"GreenRoute HCMC route planner with pollution-aware routing, AQI overlays, and cleaner travel options.","content=""GreenRoute HCMC route planner with pollution-aware routing, AQI overlays, and cleaner travel options."">"
+public/pages/index-leaflet.html,11,content,GreenRoute,"<meta name=""application-name"" content=""GreenRoute"">"
+public/pages/index-leaflet.html,16,content,GreenRoute,"<meta name=""apple-mobile-web-app-title"" content=""GreenRoute"">"
+public/pages/index-leaflet.html,20,content,GreenRoute,"<meta property=""og:site_name"" content=""GreenRoute"">"
+public/pages/index-leaflet.html,21,content,GreenRoute HCMC - Route Planner,"<meta property=""og:title"" content=""GreenRoute HCMC - Route Planner"">"
+public/pages/index-leaflet.html,23,content,Pollution-aware routing with AQI overlays and EV-friendly planning in Ho Chi Minh City.,"content=""Pollution-aware routing with AQI overlays and EV-friendly planning in Ho Chi Minh City."">"
+public/pages/index-leaflet.html,26,content,GreenRoute HCMC - Route Planner,"<meta name=""twitter:title"" content=""GreenRoute HCMC - Route Planner"">"
+public/pages/index-leaflet.html,28,content,Pollution-aware routing with AQI overlays and EV-friendly planning in Ho Chi Minh City.,"content=""Pollution-aware routing with AQI overlays and EV-friendly planning in Ho Chi Minh City."">"
+public/pages/index-leaflet.html,298,html_text,🌱 GreenRoute HCMC,<h1>🌱 GreenRoute HCMC</h1>
+public/pages/index-leaflet.html,301,html_text,Origin,<label>Origin</label>
+public/pages/index-leaflet.html,303,placeholder,Search from (e.g. District 1),"<input type=""text"" id=""origin-input"" placeholder=""Search from (e.g. District 1)"" autocomplete=""off"">"
+public/pages/index-leaflet.html,309,html_text,Destination,<label>Destination</label>
+public/pages/index-leaflet.html,311,placeholder,Where to?,"<input type=""text"" id=""dest-input"" placeholder=""Where to?"" autocomplete=""off"">"
+public/pages/index-leaflet.html,316,html_text,Plan Route,"<button class=""primary-btn"" id=""plan-btn"">Plan Route</button>"
+public/pages/index-leaflet.html,317,html_text,Show AQI Zones,"<button class=""secondary-btn"" id=""aqi-toggle-btn"" type=""button"">Show AQI Zones</button>"
+public/pages/index-leaflet.html,318,html_text,Debug Mode: Off,"<button class=""secondary-btn"" id=""debug-toggle-btn"" type=""button"">Debug Mode: Off</button>"
+public/pages/index-leaflet.html,325,html_text,Selected Route,"<span class=""stat-label"">Selected Route</span>"
+public/pages/index-leaflet.html,326,html_text,--,"<span class=""stat-value"" id=""route-label-val"">--</span>"
+public/pages/index-leaflet.html,329,html_text,Estimated Distance,"<span class=""stat-label"">Estimated Distance</span>"
+public/pages/index-leaflet.html,330,html_text,-- km,"<span class=""stat-value"" id=""dist-val"">-- km</span>"
+public/pages/index-leaflet.html,333,html_text,Estimated Time,"<span class=""stat-label"">Estimated Time</span>"
+public/pages/index-leaflet.html,334,html_text,-- mins,"<span class=""stat-value"" id=""time-val"">-- mins</span>"
+public/pages/index-leaflet.html,337,html_text,Average AQI,"<span class=""stat-label"">Average AQI</span>"
+public/pages/index-leaflet.html,338,html_text,--,"<span class=""stat-value"" id=""aqi-val"">--</span>"
+public/pages/index-leaflet.html,341,html_text,Pollution Weight,"<span class=""stat-label"">Pollution Weight</span>"
+public/pages/index-leaflet.html,342,html_text,--,"<span class=""stat-value"" id=""aqi-weight-val"">--</span>"
+public/pages/index-leaflet.html,345,html_text,Hotspot Groups,"<span class=""stat-label"">Hotspot Groups</span>"
+public/pages/index-leaflet.html,346,html_text,--,"<span class=""stat-value"" id=""hotspot-groups-val"">--</span>"
+public/pages/index-leaflet.html,349,html_text,Hotspot Peak AQI,"<span class=""stat-label"">Hotspot Peak AQI</span>"
+public/pages/index-leaflet.html,350,html_text,--,"<span class=""stat-value"" id=""hotspot-peak-val"">--</span>"
+public/js/menu.js,59,js_string_candidate,â,minimizeBtn.textContent = legend.classList.contains('minimized') ? '+' : '−';
+public/js/menu.js,210,js_string_candidate,ð Current Location,currentLocItem.textContent = '📍 Current Location';
+public/js/menu.js,221,js_string_candidate,"Current Location (${userLocation.lat.toFixed(4)}, ${userLocation.lon.toFixed(4)})","startInput.value = `Current Location (${userLocation.lat.toFixed(4)}, ${userLocation.lon.toFixed(4)})`;"
+public/js/menu.js,229,js_string_candidate,"Current Location (${freshLocation.lat.toFixed(4)}, ${freshLocation.lon.toFixed(4)})","startInput.value = `Current Location (${freshLocation.lat.toFixed(4)}, ${freshLocation.lon.toFixed(4)})`;"
+public/js/menu.js,247,js_string_candidate,ð  Home,homeItem.textContent = '🏠 Home';
+public/js/menu.js,252,js_string_candidate,ð¼ Work,workItem.textContent = '💼 Work';
+public/js/menu.js,402,js_string_candidate,No vehicle selected,"vehicleNameDisplay.textContent = ""No vehicle selected"";"
+public/js/menu.js,408,js_string_candidate,(${chosenVehicle.model}),const modelSuffix = chosenVehicle.model ? ` (${chosenVehicle.model})` : '';
+public/js/menu.js,411,js_string_candidate,${brand}${modelSuffix} (Range: ${chosenVehicle.drivingRange} km),? `${brand}${modelSuffix} (Range: ${chosenVehicle.drivingRange} km)`
+public/js/menu.js,412,js_string_candidate,${brand}${modelSuffix},: `${brand}${modelSuffix}`;
+public/js/menu.js,420,js_string_candidate,Local vehicle storage is unavailable.,throw new Error('Local vehicle storage is unavailable.');
+public/js/menu.js,471,js_string_candidate,Please fill in ${requiredFields[0]}.,: `Please fill in ${requiredFields[0]}.`;
+public/js/menu.js,476,js_string_candidate,"Please select a brand, and fill in ${requiredFields.filter((field) => field !== 'Please select a brand').join(', ')}.","return `Please select a brand, and fill in ${requiredFields.filter((field) => field !== 'Please select a brand').join(', ')}.`;"
+public/js/menu.js,479,js_string_candidate,"Please fill in ${requiredFields.slice(0, -1).join(', ')} and ${lastField}.","return `Please fill in ${requiredFields.slice(0, -1).join(', ')} and ${lastField}.`;"
+public/js/menu.js,514,js_string_candidate,Battery percentage must be between 0 and 100.,throw new Error('Battery percentage must be between 0 and 100.');
+public/js/menu.js,518,js_string_candidate,Please enter the VinFast model.,throw new Error('Please enter the VinFast model.');
+public/js/menu.js,589,js_string_candidate,<br>ð Model: ${v.model},${v.model ? `<br>🚗 Model: ${v.model}` : ''}
+public/js/menu.js,590,js_string_candidate,"<br>â¡ 250kW support: ${resolveDc250Support(v.vehicleClass, v.brand, v.model, v.supportsDc250Kw) ? 'Yes' : 'No'}","${normalizeVehicleClass(v.vehicleClass) === 'charging_car' ? `<br>⚡ 250kW support: ${resolveDc250Support(v.vehicleClass, v.brand, v.model, v.supportsDc250Kw) ? 'Yes' : 'No'}` : ''}"
+public/js/menu.js,630,js_string_candidate,Delete vehicle failed:,"console.error('Delete vehicle failed:', error);"
+public/js/menu.js,631,js_string_candidate,Failed to delete vehicle,"showToast(error.message || 'Failed to delete vehicle', 'error');"
+public/js/menu.js,656,js_string_candidate,Chosen Vehicle:,"console.log(""Chosen Vehicle:"", chosenVehicle);"
+public/js/menu.js,657,js_string_candidate,Vehicle selected:,"showToast('Vehicle selected: ' + chosenVehicle.brand, 'success');"
+public/js/menu.js,710,js_string_candidate,Battery percentage must be between 0 and 100.,"showToast('Battery percentage must be between 0 and 100.', 'warning');"
+public/js/menu.js,741,js_string_candidate,Vehicle updated successfully.,"showToast(editId ? 'Vehicle updated successfully.' : 'Vehicle added successfully.', 'success');"
+public/js/menu.js,741,js_string_candidate,Vehicle added successfully.,"showToast(editId ? 'Vehicle updated successfully.' : 'Vehicle added successfully.', 'success');"
+public/js/menu.js,743,js_string_candidate,Save vehicle failed:,"console.error('Save vehicle failed:', error);"
+public/js/menu.js,765,js_string_candidate,Load vehicles failed:,"console.error('Load vehicles failed:', error);"
+public/js/menu.js,766,js_string_candidate,Could not load vehicles from local storage.,"showToast('Could not load vehicles from local storage.', 'error');"
+public/js/menu.js,812,js_string_candidate,#${dropdownId},if (!e.target.closest(`#${dropdownId}`) && e.target !== input) {
+public/js/menu.js,960,js_string_candidate,Route planning unavailable. Make sure routes.js is loaded.,"showToast('Route planning unavailable. Make sure routes.js is loaded.', 'error');"
+public/js/menu.js,965,js_string_candidate,â³ Planning...,planRouteBtn.innerText = '⏳ Planning...';
+public/js/menu.js,987,js_string_candidate,Route planning unavailable. Make sure routes.js is loaded.,"showToast('Route planning unavailable. Make sure routes.js is loaded.', 'error');"
+public/js/menu.js,990,js_string_candidate,Route planning failed:,"console.error('Route planning failed:', err);"
+public/js/menu.js,991,js_string_candidate,Could not plan route,"showToast(err.message || 'Could not plan route', 'error');"
+public/js/menu.js,994,js_string_candidate,ðºï¸ Plan Route,planRouteBtn.innerText = '🗺️ Plan Route';
+public/js/menu.js,1013,js_string_candidate,"<div style=""padding: 16px; text-align: center; color: #888;"">No trip history yet</div>","historyList.innerHTML = '<div style=""padding: 16px; text-align: center; color: #888;"">No trip history yet</div>';"
+public/js/menu.js,1037,js_string_candidate,display: flex; justify-content: space-between; align-items: start; gap: 8px;,"<div style=""display: flex; justify-content: space-between; align-items: start; gap: 8px;"">"
+public/js/menu.js,1038,js_string_candidate,flex: 1; min-width: 0;,"<div style=""flex: 1; min-width: 0;"">"
+public/js/menu-mobile.js,59,js_string_candidate,â,minimizeBtn.textContent = legend.classList.contains('minimized') ? '+' : '−';
+public/js/menu-mobile.js,219,js_string_candidate,ð Current Location,currentLocItem.textContent = '📍 Current Location';
+public/js/menu-mobile.js,230,js_string_candidate,"Current Location (${userLocation.lat.toFixed(4)}, ${userLocation.lon.toFixed(4)})","startInput.value = `Current Location (${userLocation.lat.toFixed(4)}, ${userLocation.lon.toFixed(4)})`;"
+public/js/menu-mobile.js,238,js_string_candidate,"Current Location (${freshLocation.lat.toFixed(4)}, ${freshLocation.lon.toFixed(4)})","startInput.value = `Current Location (${freshLocation.lat.toFixed(4)}, ${freshLocation.lon.toFixed(4)})`;"
+public/js/menu-mobile.js,256,js_string_candidate,ð  Home,homeItem.textContent = '🏠 Home';
+public/js/menu-mobile.js,261,js_string_candidate,ð¼ Work,workItem.textContent = '💼 Work';
+public/js/menu-mobile.js,411,js_string_candidate,No vehicle,"vehicleNameDisplay.textContent = ""No vehicle"";"
+public/js/menu-mobile.js,417,js_string_candidate,(${chosenVehicle.model}),const modelSuffix = chosenVehicle.model ? ` (${chosenVehicle.model})` : '';
+public/js/menu-mobile.js,420,js_string_candidate,${brand}${modelSuffix} (${chosenVehicle.drivingRange} km),? `${brand}${modelSuffix} (${chosenVehicle.drivingRange} km)`
+public/js/menu-mobile.js,421,js_string_candidate,${brand}${modelSuffix},: `${brand}${modelSuffix}`;
+public/js/menu-mobile.js,429,js_string_candidate,Local vehicle storage is unavailable.,throw new Error('Local vehicle storage is unavailable.');
+public/js/menu-mobile.js,480,js_string_candidate,Please fill in ${requiredFields[0]}.,: `Please fill in ${requiredFields[0]}.`;
+public/js/menu-mobile.js,485,js_string_candidate,"Please select a brand, and fill in ${requiredFields.filter((field) => field !== 'Please select a brand').join(', ')}.","return `Please select a brand, and fill in ${requiredFields.filter((field) => field !== 'Please select a brand').join(', ')}.`;"
+public/js/menu-mobile.js,488,js_string_candidate,"Please fill in ${requiredFields.slice(0, -1).join(', ')} and ${lastField}.","return `Please fill in ${requiredFields.slice(0, -1).join(', ')} and ${lastField}.`;"
+public/js/menu-mobile.js,523,js_string_candidate,Battery percentage must be between 0 and 100.,throw new Error('Battery percentage must be between 0 and 100.');
+public/js/menu-mobile.js,527,js_string_candidate,Please enter the VinFast model.,throw new Error('Please enter the VinFast model.');
+public/js/menu-mobile.js,597,js_string_candidate,<br>ð Model: ${v.model},${v.model ? `<br>🚗 Model: ${v.model}` : ''}
+public/js/menu-mobile.js,598,js_string_candidate,"<br>â¡ 250kW support: ${resolveDc250Support(v.vehicleClass, v.brand, v.model, v.supportsDc250Kw) ? 'Yes' : 'No'}","${normalizeVehicleClass(v.vehicleClass) === 'charging_car' ? `<br>⚡ 250kW support: ${resolveDc250Support(v.vehicleClass, v.brand, v.model, v.supportsDc250Kw) ? 'Yes' : 'No'}` : ''}"
+public/js/menu-mobile.js,638,js_string_candidate,Delete vehicle failed:,"console.error('Delete vehicle failed:', error);"
+public/js/menu-mobile.js,639,js_string_candidate,Failed to delete vehicle,"showToast(error.message || 'Failed to delete vehicle', 'error');"
+public/js/menu-mobile.js,664,js_string_candidate,Chosen Vehicle:,"console.log(""Chosen Vehicle:"", chosenVehicle);"
+public/js/menu-mobile.js,665,js_string_candidate,Vehicle selected:,"showToast('Vehicle selected: ' + chosenVehicle.brand, 'success');"
+public/js/menu-mobile.js,717,js_string_candidate,Battery percentage must be between 0 and 100.,"showToast('Battery percentage must be between 0 and 100.', 'warning');"
+public/js/menu-mobile.js,748,js_string_candidate,Vehicle updated successfully.,"showToast(editId ? 'Vehicle updated successfully.' : 'Vehicle added successfully.', 'success');"
+public/js/menu-mobile.js,748,js_string_candidate,Vehicle added successfully.,"showToast(editId ? 'Vehicle updated successfully.' : 'Vehicle added successfully.', 'success');"
+public/js/menu-mobile.js,750,js_string_candidate,Save vehicle failed:,"console.error('Save vehicle failed:', error);"
+public/js/menu-mobile.js,772,js_string_candidate,Load vehicles failed:,"console.error('Load vehicles failed:', error);"
+public/js/menu-mobile.js,773,js_string_candidate,Could not load vehicles from local storage.,"showToast('Could not load vehicles from local storage.', 'error');"
+public/js/menu-mobile.js,795,js_string_candidate,Dropdown ${dropdownId} not found,console.warn(`Dropdown ${dropdownId} not found`);
+public/js/menu-mobile.js,820,js_string_candidate,#${dropdownId},if (!e.target.closest(`#${dropdownId}`) && e.target !== input) {
+public/js/menu-mobile.js,889,js_string_candidate,${x}px,tooltip.style.left = `${x}px`;
+public/js/menu-mobile.js,971,js_string_candidate,Route planning unavailable. Make sure routes.js is loaded.,"showToast('Route planning unavailable. Make sure routes.js is loaded.', 'error');"
+public/js/menu-mobile.js,976,js_string_candidate,â³ Planning...,planRouteBtn.innerText = '⏳ Planning...';
+public/js/menu-mobile.js,998,js_string_candidate,Route planning unavailable. Make sure routes.js is loaded.,"showToast('Route planning unavailable. Make sure routes.js is loaded.', 'error');"
+public/js/menu-mobile.js,1001,js_string_candidate,Route planning failed:,"console.error('Route planning failed:', err);"
+public/js/menu-mobile.js,1002,js_string_candidate,Could not plan route,"showToast(err.message || 'Could not plan route', 'error');"
+public/js/menu-mobile.js,1005,js_string_candidate,ðºï¸ Plan Route,planRouteBtn.innerText = '🗺️ Plan Route';
+public/js/menu-mobile.js,1024,js_string_candidate,"<div style=""padding: 16px; text-align: center; color: #888;"">No trip history yet</div>","historyList.innerHTML = '<div style=""padding: 16px; text-align: center; color: #888;"">No trip history yet</div>';"
+public/js/menu-mobile.js,1048,js_string_candidate,display: flex; justify-content: space-between; align-items: start; gap: 8px;,"<div style=""display: flex; justify-content: space-between; align-items: start; gap: 8px;"">"
+public/js/menu-mobile.js,1049,js_string_candidate,flex: 1; min-width: 0;,"<div style=""flex: 1; min-width: 0;"">"
+public/js/routes.js,35,js_string_candidate,${getApiBaseUrl()}${path},return `${getApiBaseUrl()}${path}`;
+public/js/routes.js,44,js_string_candidate,Request failed with status ${response.status},throw new Error(data.error || `Request failed with status ${response.status}`);
+public/js/routes.js,49,js_string_candidate,Route service returned status ${response.status}.,throw new Error(`Route service returned status ${response.status}.`);
+public/js/routes.js,51,js_string_candidate,Route service returned a non-JSON response.,throw new Error('Route service returned a non-JSON response.');
+public/js/routes.js,69,js_string_candidate,Browser-local route planner is unavailable.,throw new Error('Browser-local route planner is unavailable.');
+public/js/routes.js,83,js_string_candidate,${number.toFixed(1)}%,return Number.isFinite(number) ? `${number.toFixed(1)}%` : 'N/A';
+public/js/routes.js,83,js_string_candidate,N/A,return Number.isFinite(number) ? `${number.toFixed(1)}%` : 'N/A';
+public/js/routes.js,92,js_string_candidate,"${hours}h ${String(minutes).padStart(2, '0')}m","return `${hours}h ${String(minutes).padStart(2, '0')}m`;"
+public/js/routes.js,96,js_string_candidate,${hours}h,return `${hours}h`;
+public/js/routes.js,99,js_string_candidate,${minutes}m,return `${minutes}m`;
+public/js/routes.js,211,js_string_candidate,${Number(stop.arrival_battery_pct).toFixed(1)}%,? `${Number(stop.arrival_battery_pct).toFixed(1)}%` : 'N/A';
+public/js/routes.js,211,js_string_candidate,N/A,? `${Number(stop.arrival_battery_pct).toFixed(1)}%` : 'N/A';
+public/js/routes.js,213,js_string_candidate,${Number(stop.departure_battery_pct).toFixed(1)}%,? `${Number(stop.departure_battery_pct).toFixed(1)}%` : 'N/A';
+public/js/routes.js,213,js_string_candidate,N/A,? `${Number(stop.departure_battery_pct).toFixed(1)}%` : 'N/A';
+public/js/routes.js,216,js_string_candidate,"<br><span style=""color:#5a6175;"">Charge: ${formatDurationRoundedUp(estimatedChargingMinutes * 60)} to ${formatBatteryPct(stop.target_battery_pct)}</span>","? `<br><span style=""color:#5a6175;"">Charge: ${formatDurationRoundedUp(estimatedChargingMinutes * 60)} to ${formatBatteryPct(stop.target_battery_pct)}</span>`"
+public/js/routes.js,219,js_string_candidate,"<br><span style=""color:#5a6175;"">Profile: ${escapeHtml(stop.charger_profile)}</span>","? `<br><span style=""color:#5a6175;"">Profile: ${escapeHtml(stop.charger_profile)}</span>`"
+public/js/routes.js,222,js_string_candidate,"<br><span style=""color:#9a5b00;"">${escapeHtml(stop.charger_capability_warning)}</span>","? `<br><span style=""color:#9a5b00;"">${escapeHtml(stop.charger_capability_warning)}</span>`"
+public/js/routes.js,228,js_string_candidate,font-size:13px; min-width:160px;,"<div style=""font-size:13px; min-width:160px;"">"
+public/js/routes.js,315,js_string_candidate,City average AQI: ${routeState.routingInfo.city_average_aqi.toFixed(1)},notes.push(`City average AQI: ${routeState.routingInfo.city_average_aqi.toFixed(1)}`);
+public/js/routes.js,346,js_string_candidate,"<div class=""search-result-meta"">${escapeHtml(route.battery_warning)}</div>","? `<div class=""search-result-meta"">${escapeHtml(route.battery_warning)}</div>`"
+public/js/routes.js,351,js_string_candidate,Charging stops,${isChargingRoute ? 'Charging stops' : 'Battery-swap stops'}: <strong>${stops.length}</strong>
+public/js/routes.js,351,js_string_candidate,Battery-swap stops,${isChargingRoute ? 'Charging stops' : 'Battery-swap stops'}: <strong>${stops.length}</strong>
+public/js/routes.js,357,js_string_candidate,arrival ${formatBatteryPct(stop.arrival_battery_pct)},? ` arrival ${formatBatteryPct(stop.arrival_battery_pct)}`
+public/js/routes.js,360,js_string_candidate,", depart ${formatBatteryPct(stop.departure_battery_pct)}","? `, depart ${formatBatteryPct(stop.departure_battery_pct)}`"
+public/js/routes.js,363,js_string_candidate,", charge ${formatDurationRoundedUp(Number(stop.estimated_charging_minutes) * 60)}","? `, charge ${formatDurationRoundedUp(Number(stop.estimated_charging_minutes) * 60)}`"
+public/js/routes.js,366,js_string_candidate,", ${escapeHtml(stop.charger_profile)}","? `, ${escapeHtml(stop.charger_profile)}`"
+public/js/routes.js,369,js_string_candidate,", slots ${Number(stop.slot_count)}","? `, slots ${Number(stop.slot_count)}`"
+public/js/routes.js,371,js_string_candidate,", slots ${escapeHtml(stop.slot_count_label)}","? `, slots ${escapeHtml(stop.slot_count_label)}`"
+public/js/routes.js,374,js_string_candidate,", target ${formatBatteryPct(stop.target_battery_pct)}","? `, target ${formatBatteryPct(stop.target_battery_pct)}`"
+public/js/routes.js,378,js_string_candidate,"<div class=""search-result-meta"">${escapeHtml(stop.charger_capability_warning)}</div>","? `<div class=""search-result-meta"">${escapeHtml(stop.charger_capability_warning)}</div>`"
+public/js/routes.js,459,js_string_candidate,"<div class=""search-result-meta"">${escapeHtml(note)}</div>","? notes.map((note) => `<div class=""search-result-meta"">${escapeHtml(note)}</div>`).join('')"
+public/js/routes.js,523,js_string_candidate,Travel: ${formatDurationRoundedUp(route.travel_duration_s)}<br>Charging: ${formatDurationRoundedUp(route.charging_duration_s)}<br>Total: ${formatDurationRoundedUp(route.total_duration_s)},? `Travel: ${formatDurationRoundedUp(route.travel_duration_s)}<br>Charging: ${formatDurationRoundedUp(route.charging_duration_s)}<br>Total: ${formatDurationRoundedUp(route.total_duration_s)}`
+public/js/routes.js,524,js_string_candidate,Duration: ${formatDurationRoundedUp(route.duration_s)},: `Duration: ${formatDurationRoundedUp(route.duration_s)}`;
+public/js/routes.js,528,js_string_candidate,font-size: 12px;,"<div style=""font-size: 12px;"">"
+public/js/routes.js,588,js_string_candidate,"${startCoords.lon},${startCoords.lat}","const startStr = `${startCoords.lon},${startCoords.lat}`;"
+public/js/routes.js,589,js_string_candidate,"${endCoords.lon},${endCoords.lat}","const endStr = `${endCoords.lon},${endCoords.lat}`;"
+public/js/routes.js,607,js_string_candidate,Planning route from ${startStr} to ${endStr},console.log(`Planning route from ${startStr} to ${endStr}`);
+public/js/routes.js,612,js_string_candidate,No routes returned from server,throw new Error('No routes returned from server');
+public/js/routes.js,645,js_string_candidate,Route planning error:,"console.error('Route planning error:', err);"
+public/js/routes.js,646,js_string_candidate,Could not calculate route:,"window.showToast ? window.showToast('Could not calculate route: ' + err.message, 'error') : alert('Could not calculate route: ' + err.message);"
+public/js/routes.js,646,js_string_candidate,Could not calculate route:,"window.showToast ? window.showToast('Could not calculate route: ' + err.message, 'error') : alert('Could not calculate route: ' + err.message);"
+public/js/routes.js,667,js_string_candidate,<span>${escapeHtml(label)}</span>,"html: `<span>${escapeHtml(label)}</span>`,"
+public/js/routes.js,746,js_string_candidate,Start Location,"title: 'Start Location',"
+public/js/routes.js,766,js_string_candidate,Destination Location,"title: 'Destination Location',"
+public/js/routes.js,786,js_string_candidate,"${lat.toFixed(6)},${lon.toFixed(6)}|${name}","return `${lat.toFixed(6)},${lon.toFixed(6)}|${name}`;"
+public/js/routes.js,834,js_string_candidate,Location inputs not found,throw new Error('Location inputs not found');
+public/js/routes.js,841,js_string_candidate,Please enter a start location,throw new Error('Please enter a start location');
+public/js/routes.js,845,js_string_candidate,Please enter a destination,throw new Error('Please enter a destination');
+public/js/routes.js,856,js_string_candidate,Current Location,"display_name: 'Current Location',"
+public/js/routes.js,875,js_string_candidate,Current Location,"display_name: 'Current Location',"
+public/js/routes.js,888,js_string_candidate,"No results found for start location: ""${startText}""","throw new Error(`No results found for start location: ""${startText}""`);"
+public/js/routes.js,892,js_string_candidate,"No results found for destination: ""${destText}""","throw new Error(`No results found for destination: ""${destText}""`);"
+public/js/data-freshness-gate.js,32,js_string_candidate,AQI,"label: 'AQI',"
+public/js/data-freshness-gate.js,33,js_string_candidate,Loading AQI Station data,"loadingText: 'Loading AQI Station data',"
+public/js/data-freshness-gate.js,39,js_string_candidate,Charging Station,"label: 'Charging Station',"
+public/js/data-freshness-gate.js,40,js_string_candidate,Loading Charging Station data,"loadingText: 'Loading Charging Station data',"
+public/js/data-freshness-gate.js,46,js_string_candidate,Charging Station,"label: 'Charging Station',"
+public/js/data-freshness-gate.js,47,js_string_candidate,Loading Charging Station data,"loadingText: 'Loading Charging Station data',"
+public/js/data-freshness-gate.js,53,js_string_candidate,Charging Station,"label: 'Charging Station',"
+public/js/data-freshness-gate.js,54,js_string_candidate,Loading Charging Station data,"loadingText: 'Loading Charging Station data',"
+public/js/data-freshness-gate.js,284,js_string_candidate,${normalized.toFixed(decimals)} ${units[idx]},return `${normalized.toFixed(decimals)} ${units[idx]}`;
+public/js/data-freshness-gate.js,295,js_string_candidate,"${hours}h ${String(remainingMinutes).padStart(2, '0')}m","return `${hours}h ${String(remainingMinutes).padStart(2, '0')}m`;"
+public/js/data-freshness-gate.js,299,js_string_candidate,"${minutes}m ${String(seconds).padStart(2, '0')}s","return `${minutes}m ${String(seconds).padStart(2, '0')}s`;"
+public/js/data-freshness-gate.js,302,js_string_candidate,${seconds}s,return `${seconds}s`;
+public/js/data-freshness-gate.js,393,js_string_candidate,Loading dataset,const loadingText = dataset.loadingText || 'Loading dataset';
+public/js/data-freshness-gate.js,404,js_string_candidate,~${formatEta(etaMs)} left,: `~${formatEta(etaMs)} left`;
+public/js/data-freshness-gate.js,406,js_string_candidate,${formatBytes(loaded)} loaded,let dataText = `${formatBytes(loaded)} loaded`;
+public/js/data-freshness-gate.js,409,js_string_candidate,${formatBytes(loaded)} loaded Â· ~${formatBytes(knownTotal)} estimated,dataText = `${formatBytes(loaded)} loaded · ~${formatBytes(knownTotal)} estimated`;
+public/js/data-freshness-gate.js,412,js_string_candidate,${formatBytes(loaded)} / ${formatBytes(knownTotal)} (${pct}%),dataText = `${formatBytes(loaded)} / ${formatBytes(knownTotal)} (${pct}%)`;
+public/js/data-freshness-gate.js,417,js_string_candidate,${loadingText} Â· ${phaseText} Â· ${dataText} Â· ${etaText},return `${loadingText} · ${phaseText} · ${dataText} · ${etaText}`;
+public/js/data-freshness-gate.js,420,js_string_candidate,${loadingText} Â· ${phaseText} Â· ${dataText} Â· ${etaText},return `${loadingText} · ${phaseText} · ${dataText} · ${etaText}`;
+public/js/data-freshness-gate.js,516,js_string_candidate,${minutes}m,return `${minutes}m`;
+public/js/data-freshness-gate.js,520,js_string_candidate,${hours}h,return `${hours}h`;
+public/js/data-freshness-gate.js,523,js_string_candidate,"${hours}h ${String(minutes).padStart(2, '0')}m","return `${hours}h ${String(minutes).padStart(2, '0')}m`;"
+public/js/data-freshness-gate.js,533,js_string_candidate,dataset-freshness-overlay hidden,overlayEl.className = 'dataset-freshness-overlay hidden';
+public/js/data-freshness-gate.js,535,js_string_candidate,Use saved data,"<button type=""button"" class=""dataset-freshness-close"" aria-label=""Use saved data"">X</button>"
+public/js/data-freshness-gate.js,627,js_string_candidate,Browser data store is unavailable.,throw new Error('Browser data store is unavailable.');
+public/js/data-freshness-gate.js,653,js_string_candidate,${labels[0]} and ${labels[1]},? `${labels[0]} and ${labels[1]}`
+public/js/data-freshness-gate.js,656,js_string_candidate,Data for ${labelText} was loaded ${formatAge(oldestAgeMs)} ago,return `Data for ${labelText} was loaded ${formatAge(oldestAgeMs)} ago`;
+public/js/data-freshness-gate.js,662,js_string_candidate,Browser data store is unavailable.,throw new Error('Browser data store is unavailable.');
+public/js/pollution.js,20,js_string_candidate,${stats.count} stations Â· Avg AQI ${averageLabel},"title=""${stats.count} stations · Avg AQI ${averageLabel}"""
+public/js/pollution.js,112,js_string_candidate,${getApiBaseUrl()}${path},return `${getApiBaseUrl()}${path}`;
+public/js/pollution.js,122,js_string_candidate,Request failed with status ${response.status},throw new Error(data.error || `Request failed with status ${response.status}`);
+public/js/pollution.js,128,js_string_candidate,AQI service returned status ${response.status}.,throw new Error(`AQI service returned status ${response.status}.`);
+public/js/pollution.js,131,js_string_candidate,AQI service returned a non-JSON response.,throw new Error('AQI service returned a non-JSON response.');
+public/js/pollution.js,548,js_string_candidate,Good,"if (aqi <= 50) return { label: ""Good"", emoji: ""🙂"", color: ""#9cd84e"" };"
+public/js/pollution.js,548,js_string_candidate,ð,"if (aqi <= 50) return { label: ""Good"", emoji: ""🙂"", color: ""#9cd84e"" };"
+public/js/pollution.js,549,js_string_candidate,Moderate,"if (aqi <= 100) return { label: ""Moderate"", emoji: ""😐"", color: ""#facf39"" };"
+public/js/pollution.js,549,js_string_candidate,ð,"if (aqi <= 100) return { label: ""Moderate"", emoji: ""😐"", color: ""#facf39"" };"
+public/js/pollution.js,550,js_string_candidate,Unhealthy for Sensitive Groups,"if (aqi <= 150) return { label: ""Unhealthy for Sensitive Groups"", emoji: ""😷"", color: ""#f99049"" };"
+public/js/pollution.js,550,js_string_candidate,ð·,"if (aqi <= 150) return { label: ""Unhealthy for Sensitive Groups"", emoji: ""😷"", color: ""#f99049"" };"
+public/js/pollution.js,551,js_string_candidate,Unhealthy,"if (aqi <= 200) return { label: ""Unhealthy"", emoji: ""🤒"", color: ""#f65e5f"" };"
+public/js/pollution.js,551,js_string_candidate,ð¤,"if (aqi <= 200) return { label: ""Unhealthy"", emoji: ""🤒"", color: ""#f65e5f"" };"
+public/js/pollution.js,552,js_string_candidate,Very Unhealthy,"if (aqi <= 300) return { label: ""Very Unhealthy"", emoji: ""😨"", color: ""#a070b6"" };"
+public/js/pollution.js,552,js_string_candidate,ð¨,"if (aqi <= 300) return { label: ""Very Unhealthy"", emoji: ""😨"", color: ""#a070b6"" };"
+public/js/pollution.js,553,js_string_candidate,Hazardous,"return { label: ""Hazardous"", emoji: ""☠️"", color: ""#a06a7b"" };"
+public/js/pollution.js,553,js_string_candidate,â ï¸,"return { label: ""Hazardous"", emoji: ""☠️"", color: ""#a06a7b"" };"
+public/js/pollution.js,733,js_string_candidate,${weather.weatherIcon} ${weather.temp}Â°,el.querySelector('.weather-icon-temp').textContent = `${weather.weatherIcon} ${weather.temp}°`;
+public/js/pollution.js,735,js_string_candidate,${weather.humidity}%,el.querySelector('.weather-humidity').textContent = `${weather.humidity}%`;
+public/js/pollution.js,736,js_string_candidate,${weather.windSpeed} km/h,el.querySelector('.weather-wind').textContent = `${weather.windSpeed} km/h`;
+public/js/pollution.js,737,js_string_candidate,${weather.pressure} mbar,el.querySelector('.weather-pressure').textContent = `${weather.pressure} mbar`;
+public/js/location.js,117,js_string_candidate,Geolocation not supported,"if (!silent) window.showToast ? window.showToast('Geolocation not supported', 'error') : alert('Geolocation not supported');"
+public/js/location.js,117,js_string_candidate,Geolocation not supported,"if (!silent) window.showToast ? window.showToast('Geolocation not supported', 'error') : alert('Geolocation not supported');"
+public/js/location.js,130,js_string_candidate,Location access denied,const msg = err && err.code === 1 ? 'Location access denied' : 'Could not get location';
+public/js/location.js,130,js_string_candidate,Could not get location,const msg = err && err.code === 1 ? 'Location access denied' : 'Could not get location';
+public/js/app.js,213,js_string_candidate,${apiBaseUrl}${path},return `${apiBaseUrl}${path}`;
+public/js/app.js,442,js_string_candidate,Request failed with status ${response.status},throw new Error(data.error || `Request failed with status ${response.status}`);
+public/js/app.js,448,js_string_candidate,Route service returned status ${response.status} instead of JSON. Check that the app is running on http://localhost:3000.,throw new Error(`Route service returned status ${response.status} instead of JSON. Check that the app is running on http://localhost:3000.`);
+public/js/app.js,451,js_string_candidate,Route service returned a non-JSON response. Check that the app is running on http://localhost:3000.,throw new Error('Route service returned a non-JSON response. Check that the app is running on http://localhost:3000.');
+public/js/app.js,460,js_string_candidate,&lat=${this.userLocation.lat}&lon=${this.userLocation.lon},url += `&lat=${this.userLocation.lat}&lon=${this.userLocation.lon}`;
+public/js/app.js,511,js_string_candidate,Google,badge.innerText = res.source.includes('google') ? 'Google' : 'OSM';
+public/js/app.js,511,js_string_candidate,OSM,badge.innerText = res.source.includes('google') ? 'Google' : 'OSM';
+public/js/app.js,608,js_string_candidate,"${hours}h ${String(minutes).padStart(2, '0')}m","return `${hours}h ${String(minutes).padStart(2, '0')}m`;"
+public/js/app.js,612,js_string_candidate,${hours}h,return `${hours}h`;
+public/js/app.js,615,js_string_candidate,${minutes}m,return `${minutes}m`;
+public/js/app.js,737,js_string_candidate,Hide AQI Zones,toggleButton.innerText = this.aqiOverlayVisible ? 'Hide AQI Zones' : 'Show AQI Zones';
+public/js/app.js,737,js_string_candidate,Show AQI Zones,toggleButton.innerText = this.aqiOverlayVisible ? 'Hide AQI Zones' : 'Show AQI Zones';
+public/js/app.js,745,js_string_candidate,Debug Mode: On,toggleButton.innerText = this.debugMode ? 'Debug Mode: On' : 'Debug Mode: Off';
+public/js/app.js,745,js_string_candidate,Debug Mode: Off,toggleButton.innerText = this.debugMode ? 'Debug Mode: On' : 'Debug Mode: Off';
+public/js/app.js,895,js_string_candidate,Could not load AQI zones: ${error.message},"showToast(`Could not load AQI zones: ${error.message}`, 'error');"
+public/js/app.js,1027,js_string_candidate,"<span class=""route-option-badge"">${badges.join(' â¢ ')}</span>","? `<span class=""route-option-badge"">${badges.join(' • ')}</span>`"
+public/js/app.js,1032,js_string_candidate,N/A,"<span class=""route-option-meta"">${(route.distance_m / 1000).toFixed(2)} km • ${Number.isFinite(Number(route.total_duration_s)) ? this.formatDurationRoundedUp(route.total_duration_s) : this.formatDurationRoundedUp(route.duration_s)} • AQI ${Number.isF"
+public/js/app.js,1055,js_string_candidate,City average AQI: ${this.routingInfo.city_average_aqi.toFixed(1)},notes.push(`City average AQI: ${this.routingInfo.city_average_aqi.toFixed(1)}`);
+public/js/app.js,1059,js_string_candidate,AQI map updated after this route was planned. Re-plan to refresh route AQI comparison.,notes.push('AQI map updated after this route was planned. Re-plan to refresh route AQI comparison.');
+public/js/app.js,1068,js_string_candidate,hotspot groups ${selectedRoute.hotspot_group_count},debugBits.push(`hotspot groups ${selectedRoute.hotspot_group_count}`);
+public/js/app.js,1072,js_string_candidate,peak hotspot AQI ${selectedRoute.hotspot_peak_aqi.toFixed(0)},debugBits.push(`peak hotspot AQI ${selectedRoute.hotspot_peak_aqi.toFixed(0)}`);
+public/js/app.js,1076,js_string_candidate,source ${selectedRoute.source},debugBits.push(`source ${selectedRoute.source}`);
+public/js/app.js,1080,js_string_candidate,Debug: ${debugBits.join(' â¢ ')},notes.push(`Debug: ${debugBits.join(' • ')}`);
+public/js/app.js,1143,js_string_candidate,Please select both origin and destination,"showToast('Please select both origin and destination', 'warning');"
+public/js/app.js,1149,js_string_candidate,Planning...,startBtn.innerText = 'Planning...';
+public/js/app.js,1157,js_string_candidate,Browser-local route planner is unavailable.,throw new Error('Browser-local route planner is unavailable.');
+public/js/app.js,1173,js_string_candidate,No routes returned,throw new Error('No routes returned');
+public/js/app.js,1190,js_string_candidate,Could not calculate route:,"showToast('Could not calculate route: ' + err.message, 'error');"
+public/js/app.js,1193,js_string_candidate,Plan Route,startBtn.innerText = 'Plan Route';
+public/js/toast.js,23,js_string_candidate,toast toast-${type},el.className = `toast toast-${type}`;
+public/js/toast.js,24,js_string_candidate,"<span class=""toast-icon"">${icon}</span><span class=""toast-msg"">${message}</span>","el.innerHTML = `<span class=""toast-icon"">${icon}</span><span class=""toast-msg"">${message}</span>`;"
+lib/logic/client_route_planner.js,283,js_string_candidate,"${lon},${lat}","const coordinateString = coordinates.map(({ lon, lat }) => `${lon},${lat}`).join(';');"
+lib/logic/client_route_planner.js,292,js_string_candidate,Routing failed,throw new Error(data.message || 'Routing failed');
+lib/logic/client_route_planner.js,713,js_string_candidate,Battery swap station,"name: station.name || (normalizedStationType === 'battery_swap' ? 'Battery swap station' : 'Charging station'),"
+lib/logic/client_route_planner.js,713,js_string_candidate,Charging station,"name: station.name || (normalizedStationType === 'battery_swap' ? 'Battery swap station' : 'Charging station'),"
+lib/logic/client_route_planner.js,1009,js_string_candidate,Browser data store is unavailable.,throw new Error('Browser data store is unavailable.');
+lib/logic/client_route_planner.js,1027,js_string_candidate,Browser data store is unavailable.,throw new Error('Browser data store is unavailable.');
+lib/logic/client_route_planner.js,1159,js_string_candidate,No valid route candidates returned,throw new Error('No valid route candidates returned');
+lib/logic/browser_data_store.js,174,js_string_candidate,Invalid vehicle payload.,const error = new Error('Invalid vehicle payload.');
+lib/logic/browser_data_store.js,230,js_string_candidate,"${Date.now()}_${Math.random().toString(36).slice(2, 9)}","id: `${Date.now()}_${Math.random().toString(36).slice(2, 9)}`,"
+lib/logic/browser_data_store.js,334,js_string_candidate,Failed to open IndexedDB.,request.onerror = () => reject(request.error || new Error('Failed to open IndexedDB.'));
+lib/logic/browser_data_store.js,335,js_string_candidate,IndexedDB upgrade was blocked by another tab.,request.onblocked = () => reject(new Error('IndexedDB upgrade was blocked by another tab.'));
+lib/logic/browser_data_store.js,350,js_string_candidate,datasetType is required.,throw new Error('datasetType is required.');
+lib/logic/browser_data_store.js,353,js_string_candidate,${regionId}:${datasetType}:${source},return `${regionId}:${datasetType}:${source}`;
+lib/logic/browser_data_store.js,394,js_string_candidate,IndexedDB request failed.,request.onerror = () => reject(request.error || new Error('IndexedDB request failed.'));
+lib/logic/browser_data_store.js,411,js_string_candidate,Failed to save dataset.,transaction.onerror = () => reject(transaction.error || new Error('Failed to save dataset.'));
+lib/logic/browser_data_store.js,412,js_string_candidate,Dataset save was aborted.,transaction.onabort = () => reject(transaction.error || new Error('Dataset save was aborted.'));
+lib/logic/browser_data_store.js,477,js_string_candidate,Failed to delete expired datasets.,transaction.onerror = () => reject(transaction.error || new Error('Failed to delete expired datasets.'));
+lib/logic/browser_data_store.js,478,js_string_candidate,Expired dataset deletion was aborted.,transaction.onabort = () => reject(transaction.error || new Error('Expired dataset deletion was aborted.'));
+lib/logic/browser_data_store.js,494,js_string_candidate,${baseUrl}${value},return `${baseUrl}${value}`;
+lib/logic/browser_data_store.js,558,js_string_candidate,Request failed with status ${response.status},throw new Error(data?.error || `Request failed with status ${response.status}`);
+lib/logic/local_db_control.js,51,js_string_candidate,localStorage is not available in this browser context.,throw new Error('localStorage is not available in this browser context.');
+lib/logic/local_db_control.js,102,js_string_candidate,localStorage is not available in this browser context.,throw new Error('localStorage is not available in this browser context.');
+index.js,79,js_string_candidate,Unknown charging snapshot category,const error = new Error('Unknown charging snapshot category');
+index.js,169,js_string_candidate,"${lon},${lat}","const coordinateString = coordinates.map(({ lon, lat }) => `${lon},${lat}`).join(';');"
+index.js,179,js_string_candidate,Routing failed,throw new Error(data.message || 'Routing failed');
+index.js,202,js_string_candidate,Routing failed,throw new Error(data.message || 'Routing failed');
+index.js,1047,js_string_candidate,Serving charging snapshot fallback for ${category}.,console.warn(`Serving charging snapshot fallback for ${category}.`);
+index.js,1200,js_string_candidate,No valid route candidates returned,const noRoutesError = new Error('No valid route candidates returned');
+index.js,1337,js_string_candidate,Server running at http://localhost:${port},console.log(`Server running at http://localhost:${port}`);
+public/site.webmanifest,2,manifest_string,GreenRoute HCMC,"""name"": ""GreenRoute HCMC"","
+public/site.webmanifest,3,manifest_string,GreenRoute,"""short_name"": ""GreenRoute"","
+public/site.webmanifest,4,manifest_string,Pollution-aware route planning for Ho Chi Minh City,"""description"": ""Pollution-aware route planning for Ho Chi Minh City"","
+public/site.webmanifest,9,manifest_string,image/png,"""type"": ""image/png"""
+public/site.webmanifest,14,manifest_string,image/png,"""type"": ""image/png"""

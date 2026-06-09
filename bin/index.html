@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html class="h-full">
+
+<head>
+    <title>Pollution-Aware Routing Demo</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="h-full min-h-screen overflow-hidden">
+
+    <div id="map" class="h-full w-full"></div>
+    <div id="info-box" class="fixed top-3 right-3 bg-white shadow rounded-lg px-3 py-2 text-sm font-sans z-[1100]">Click a route to highlight!</div>
+
+    <!-- Toggle Buttons -->
+    <div class="fixed top-5 left-5 z-[1100] flex gap-2">
+        <button class="toggle-btn active text-xs font-semibold px-3 py-2 rounded-full border border-white/30 bg-white/30 backdrop-blur text-black transition duration-300 hover:bg-white/40 hover:border-white/40" data-overlay="info-overlay">ℹ️ Info</button>
+        <button class="toggle-btn text-xs font-semibold px-3 py-2 rounded-full border border-white/30 bg-white/20 backdrop-blur text-black transition duration-300 hover:bg-white/30 hover:border-white/40" data-overlay="settings-overlay">⚙️ Settings</button>
+        <button class="toggle-btn text-xs font-semibold px-3 py-2 rounded-full border border-white/30 bg-white/20 backdrop-blur text-black transition duration-300 hover:bg-white/30 hover:border-white/40" data-overlay="blue-overlay">💎 Showcase</button>
+    </div>
+
+    <!-- Info Overlay -->
+    <div id="info-overlay" class="overlay fixed top-24 left-5 z-[1050] w-80 max-h-[500px] overflow-y-auto bg-white/15 backdrop-blur border border-white/25 rounded-xl p-6 text-black block opacity-100 transition-opacity duration-300">
+        <h2 class="text-xl font-semibold text-slate-900 mb-3">Route Information</h2>
+        <p class="text-sm leading-relaxed text-slate-700 mb-4">Click on any route to view its Air Quality Index (AQI) and details.</p>
+        <div class="overlay-item bg-white/20 rounded-md p-3 mb-2 text-sm">
+            <strong>Route 1:</strong> Low pollution zone
+        </div>
+        <div class="overlay-item bg-white/20 rounded-md p-3 mb-2 text-sm">
+            <strong>Route 2:</strong> Moderate pollution
+        </div>
+        <div class="overlay-item bg-white/20 rounded-md p-3 text-sm">
+            <strong>Route 3:</strong> High pollution area
+        </div>
+    </div>
+
+    <!-- Settings Overlay -->
+    <div id="settings-overlay" class="overlay fixed top-24 left-5 z-[1050] w-80 max-h-[500px] overflow-y-auto bg-white/15 backdrop-blur border border-white/25 rounded-xl p-6 text-black hidden opacity-0 transition-opacity duration-300">
+        <h2 class="text-xl font-semibold text-slate-900 mb-3">Settings</h2>
+        <p class="text-sm leading-relaxed text-slate-700 mb-4">Customize your routing preferences.</p>
+        <div class="overlay-item bg-white/20 rounded-md p-3 mb-2 text-sm">
+            <label class="inline-flex items-center gap-2"><input type="checkbox" class="form-checkbox h-4 w-4 text-indigo-600" checked> Show pollution grid</label>
+        </div>
+        <div class="overlay-item bg-white/20 rounded-md p-3 mb-2 text-sm">
+            <label class="inline-flex items-center gap-2"><input type="checkbox" class="form-checkbox h-4 w-4 text-indigo-600" checked> Highlight best route</label>
+        </div>
+        <div class="overlay-item bg-white/20 rounded-md p-3 text-sm">
+            <label class="inline-flex items-center gap-2"><input type="checkbox" class="form-checkbox h-4 w-4 text-indigo-600"> Show altitude</label>
+        </div>
+    </div>
+
+    <!-- Blue Showcase Overlay -->
+    <div id="blue-overlay" class="overlay fixed top-24 left-5 z-[1050] w-80 max-h-[500px] overflow-y-auto bg-blue-100/40 backdrop-blur border border-blue-200 rounded-xl p-6 text-slate-800 hidden opacity-0 transition-opacity duration-300">
+        <h2 class="text-xl font-semibold text-blue-800 mb-3">Blue Overlay Showcase</h2>
+        <p class="text-sm leading-relaxed text-blue-700 mb-4">This is an example overlay with a blue tinted glassmorphism effect to showcase multiple overlay options.</p>
+        <div class="overlay-item bg-white/30 rounded-md p-3 mb-2 text-sm">Feature 1: Beautiful blue design</div>
+        <div class="overlay-item bg-white/30 rounded-md p-3 mb-2 text-sm">Feature 2: Smooth transitions</div>
+        <div class="overlay-item bg-white/30 rounded-md p-3 text-sm">Feature 3: Dynamic toggling</div>
+    </div>
+
+    <button class="glass-btn fixed bottom-5 right-24 z-[1100] px-4 py-2 rounded-full bg-white/25 backdrop-blur border border-white/30 shadow-lg text-sm font-semibold text-slate-900 transition duration-300 hover:bg-white/40 active:translate-y-[1px]">Test</button>
+    <button id="locateBtn" class="fixed bottom-5 right-5 z-[1100] w-12 h-12 rounded-full border-none bg-white shadow-md text-xl">📍</button>
+
+    <script src="js/map.js"></script>
+    <script src="js/pollution.js"></script>
+    <script src="js/routes.js"></script>
+    <script src="js/location.js"></script>
+    <script src="js/overlay-toggle.js"></script>
+
+</body>
+
+</html>
